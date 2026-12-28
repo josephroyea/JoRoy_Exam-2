@@ -1,0 +1,3908 @@
+{
+  "Module 1 – Deep Learning Algorithms": [
+    {
+      "id": "001",
+      "question": "What is the primary role of an activation function in a neural network?",
+      "options": [
+        "Split data into batches",
+        "Introduce non-linearity",
+        "Calculate the learning rate",
+        "Normalise the training labels"
+      ],
+      "answer": 1,
+      "explanation": "Without non-linear activations, stacked layers collapse to an equivalent linear transformation.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "002",
+      "question": "Which component stores the learnable parameters of a dense neural network?",
+      "options": [
+        "Epochs and batches",
+        "Labels and predictions",
+        "Weights and biases",
+        "Loss curves"
+      ],
+      "answer": 2,
+      "explanation": "Weights and biases are adjusted during training to minimise the loss function.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "003",
+      "question": "What does backpropagation calculate?",
+      "options": [
+        "The order of training examples",
+        "The number of hidden layers",
+        "The test-set accuracy only",
+        "Gradients of the loss with respect to parameters"
+      ],
+      "answer": 3,
+      "explanation": "Backpropagation applies the chain rule to compute parameter gradients efficiently.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "004",
+      "question": "Which optimiser adapts learning rates for individual parameters using running estimates of gradients and squared gradients?",
+      "options": [
+        "PCA",
+        "Adam",
+        "Apriori",
+        "K-means"
+      ],
+      "answer": 1,
+      "explanation": "Adam combines momentum-like first-moment estimates with second-moment estimates.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "005",
+      "question": "What is the main purpose of dropout?",
+      "options": [
+        "Guarantee zero training error",
+        "Increase image resolution",
+        "Replace the loss function",
+        "Reduce overfitting by randomly disabling units during training"
+      ],
+      "answer": 3,
+      "explanation": "Dropout discourages co-adaptation and acts as a regularisation technique.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "006",
+      "question": "What does an epoch represent?",
+      "options": [
+        "One update to a single weight",
+        "One complete pass through the training dataset",
+        "A single prediction",
+        "The validation dataset size"
+      ],
+      "answer": 1,
+      "explanation": "An epoch means the model has processed every training example once.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "007",
+      "question": "Which architecture is especially suited to local spatial patterns in images?",
+      "options": [
+        "Convolutional Neural Network",
+        "Naive Bayes",
+        "Linear regression",
+        "K-means"
+      ],
+      "answer": 0,
+      "explanation": "Convolutional filters learn local features such as edges, textures and shapes.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "008",
+      "question": "Why are LSTM networks useful for sequential data?",
+      "options": [
+        "They remove the need for training data",
+        "They guarantee stationarity",
+        "They only support images",
+        "Gates help retain or discard information over time"
+      ],
+      "answer": 3,
+      "explanation": "LSTM gates regulate information flow and help mitigate vanishing gradients.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "009",
+      "question": "What is the purpose of a validation set?",
+      "options": [
+        "Tune model choices without using the final test set",
+        "Train the model twice",
+        "Calculate labels automatically",
+        "Replace all training data"
+      ],
+      "answer": 0,
+      "explanation": "Validation data supports model selection and hyperparameter tuning.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "010",
+      "question": "For demand forecasting, why can time-based splitting be preferable to random splitting?",
+      "options": [
+        "It preserves chronological order and reduces future-data leakage",
+        "It increases the number of observations",
+        "It removes seasonality",
+        "It guarantees lower error"
+      ],
+      "answer": 0,
+      "explanation": "A chronological split better simulates forecasting future periods from past observations.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "011",
+      "question": "What does MAE measure?",
+      "options": [
+        "Explained variance only",
+        "Average squared prediction error",
+        "Percentage of correct classes",
+        "Average absolute prediction error"
+      ],
+      "answer": 3,
+      "explanation": "MAE averages the absolute differences between actual and predicted values.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "012",
+      "question": "What is a common risk when using future promotions as a feature in historical demand forecasts?",
+      "options": [
+        "Image aliasing",
+        "Under-sampling",
+        "Tokenisation",
+        "Data leakage"
+      ],
+      "answer": 3,
+      "explanation": "A feature unavailable at forecast time leaks future information into training.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "013",
+      "question": "Which metric penalises large forecast errors more strongly than MAE?",
+      "options": [
+        "Recall",
+        "Median",
+        "Accuracy",
+        "RMSE"
+      ],
+      "answer": 3,
+      "explanation": "Squaring errors before averaging makes RMSE more sensitive to large misses.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "014",
+      "question": "What is teacher forcing commonly used for?",
+      "options": [
+        "Training sequence models with the true previous target as input",
+        "Selecting image crops",
+        "Clustering speech samples",
+        "Reducing dataset dimensions"
+      ],
+      "answer": 0,
+      "explanation": "Teacher forcing can stabilise sequence training by feeding ground-truth prior outputs.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "015",
+      "question": "What is an attention mechanism designed to do?",
+      "options": [
+        "Set the batch size",
+        "Delete all hidden states",
+        "Weight the relevance of different input positions",
+        "Convert regression into clustering"
+      ],
+      "answer": 2,
+      "explanation": "Attention lets a model focus on the most relevant parts of an input sequence.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "016",
+      "question": "In speech recognition, what is an acoustic model responsible for?",
+      "options": [
+        "Compressing database tables",
+        "Choosing a user interface colour",
+        "Relating audio features to phonetic or subword units",
+        "Ranking products"
+      ],
+      "answer": 2,
+      "explanation": "Acoustic modelling maps acoustic evidence to linguistic units.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "017",
+      "question": "What does a spectrogram display?",
+      "options": [
+        "A list of model weights",
+        "Only the speaker's identity",
+        "A transcript with punctuation",
+        "Signal energy across time and frequency"
+      ],
+      "answer": 3,
+      "explanation": "A spectrogram represents how frequency content changes over time.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "018",
+      "question": "Why is a mel scale used in many speech systems?",
+      "options": [
+        "It guarantees speaker independence",
+        "It approximates human frequency perception",
+        "It converts audio to text directly",
+        "It removes all background noise"
+      ],
+      "answer": 1,
+      "explanation": "Mel spacing allocates frequency resolution in a perceptually motivated way.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "019",
+      "question": "What is word error rate based on?",
+      "options": [
+        "Correctly classified images",
+        "Mean squared audio amplitude",
+        "Number of neural layers",
+        "Substitutions, deletions and insertions relative to reference words"
+      ],
+      "answer": 3,
+      "explanation": "WER is (S + D + I) divided by the number of reference words.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "020",
+      "question": "What is a key benefit of transfer learning?",
+      "options": [
+        "Avoid all evaluation",
+        "Reuse representations learned on a related large dataset",
+        "Remove the need for labels in every task",
+        "Guarantee no bias"
+      ],
+      "answer": 1,
+      "explanation": "Pretrained representations can reduce data and compute needs for downstream tasks.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "021",
+      "question": "During an implementation review, a learner is asked: What is the primary role of an activation function in a neural network?",
+      "options": [
+        "Calculate the learning rate",
+        "Introduce non-linearity",
+        "Normalise the training labels",
+        "Split data into batches"
+      ],
+      "answer": 1,
+      "explanation": "Without non-linear activations, stacked layers collapse to an equivalent linear transformation.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "022",
+      "question": "Which choice best reflects the principle behind the following concept? Which component stores the learnable parameters of a dense neural network?",
+      "options": [
+        "Labels and predictions",
+        "Loss curves",
+        "Epochs and batches",
+        "Weights and biases"
+      ],
+      "answer": 3,
+      "explanation": "Weights and biases are adjusted during training to minimise the loss function.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "023",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does backpropagation calculate?",
+      "options": [
+        "Gradients of the loss with respect to parameters",
+        "The order of training examples",
+        "The number of hidden layers",
+        "The test-set accuracy only"
+      ],
+      "answer": 0,
+      "explanation": "Backpropagation applies the chain rule to compute parameter gradients efficiently.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "024",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Which optimiser adapts learning rates for individual parameters using running estimates of gradients and squared gradients?",
+      "options": [
+        "PCA",
+        "Adam",
+        "K-means",
+        "Apriori"
+      ],
+      "answer": 1,
+      "explanation": "Adam combines momentum-like first-moment estimates with second-moment estimates.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "025",
+      "question": "During an implementation review, a learner is asked: What is the main purpose of dropout?",
+      "options": [
+        "Guarantee zero training error",
+        "Reduce overfitting by randomly disabling units during training",
+        "Replace the loss function",
+        "Increase image resolution"
+      ],
+      "answer": 1,
+      "explanation": "Dropout discourages co-adaptation and acts as a regularisation technique.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "026",
+      "question": "Which choice best reflects the principle behind the following concept? What does an epoch represent?",
+      "options": [
+        "The validation dataset size",
+        "A single prediction",
+        "One complete pass through the training dataset",
+        "One update to a single weight"
+      ],
+      "answer": 2,
+      "explanation": "An epoch means the model has processed every training example once.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "027",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? Which architecture is especially suited to local spatial patterns in images?",
+      "options": [
+        "Naive Bayes",
+        "K-means",
+        "Linear regression",
+        "Convolutional Neural Network"
+      ],
+      "answer": 3,
+      "explanation": "Convolutional filters learn local features such as edges, textures and shapes.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "028",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Why are LSTM networks useful for sequential data?",
+      "options": [
+        "Gates help retain or discard information over time",
+        "They guarantee stationarity",
+        "They only support images",
+        "They remove the need for training data"
+      ],
+      "answer": 0,
+      "explanation": "LSTM gates regulate information flow and help mitigate vanishing gradients.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "029",
+      "question": "During an implementation review, a learner is asked: What is the purpose of a validation set?",
+      "options": [
+        "Calculate labels automatically",
+        "Replace all training data",
+        "Tune model choices without using the final test set",
+        "Train the model twice"
+      ],
+      "answer": 2,
+      "explanation": "Validation data supports model selection and hyperparameter tuning.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "030",
+      "question": "Which choice best reflects the principle behind the following concept? For demand forecasting, why can time-based splitting be preferable to random splitting?",
+      "options": [
+        "It guarantees lower error",
+        "It increases the number of observations",
+        "It removes seasonality",
+        "It preserves chronological order and reduces future-data leakage"
+      ],
+      "answer": 3,
+      "explanation": "A chronological split better simulates forecasting future periods from past observations.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "031",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does MAE measure?",
+      "options": [
+        "Average squared prediction error",
+        "Explained variance only",
+        "Average absolute prediction error",
+        "Percentage of correct classes"
+      ],
+      "answer": 2,
+      "explanation": "MAE averages the absolute differences between actual and predicted values.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "032",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a common risk when using future promotions as a feature in historical demand forecasts?",
+      "options": [
+        "Tokenisation",
+        "Under-sampling",
+        "Image aliasing",
+        "Data leakage"
+      ],
+      "answer": 3,
+      "explanation": "A feature unavailable at forecast time leaks future information into training.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "033",
+      "question": "During an implementation review, a learner is asked: Which metric penalises large forecast errors more strongly than MAE?",
+      "options": [
+        "Accuracy",
+        "Median",
+        "RMSE",
+        "Recall"
+      ],
+      "answer": 2,
+      "explanation": "Squaring errors before averaging makes RMSE more sensitive to large misses.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "034",
+      "question": "Which choice best reflects the principle behind the following concept? What is teacher forcing commonly used for?",
+      "options": [
+        "Selecting image crops",
+        "Reducing dataset dimensions",
+        "Training sequence models with the true previous target as input",
+        "Clustering speech samples"
+      ],
+      "answer": 2,
+      "explanation": "Teacher forcing can stabilise sequence training by feeding ground-truth prior outputs.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "035",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is an attention mechanism designed to do?",
+      "options": [
+        "Weight the relevance of different input positions",
+        "Delete all hidden states",
+        "Set the batch size",
+        "Convert regression into clustering"
+      ],
+      "answer": 0,
+      "explanation": "Attention lets a model focus on the most relevant parts of an input sequence.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "036",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? In speech recognition, what is an acoustic model responsible for?",
+      "options": [
+        "Compressing database tables",
+        "Relating audio features to phonetic or subword units",
+        "Choosing a user interface colour",
+        "Ranking products"
+      ],
+      "answer": 1,
+      "explanation": "Acoustic modelling maps acoustic evidence to linguistic units.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "037",
+      "question": "During an implementation review, a learner is asked: What does a spectrogram display?",
+      "options": [
+        "Signal energy across time and frequency",
+        "A list of model weights",
+        "A transcript with punctuation",
+        "Only the speaker's identity"
+      ],
+      "answer": 0,
+      "explanation": "A spectrogram represents how frequency content changes over time.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "038",
+      "question": "Which choice best reflects the principle behind the following concept? Why is a mel scale used in many speech systems?",
+      "options": [
+        "It removes all background noise",
+        "It approximates human frequency perception",
+        "It converts audio to text directly",
+        "It guarantees speaker independence"
+      ],
+      "answer": 1,
+      "explanation": "Mel spacing allocates frequency resolution in a perceptually motivated way.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "039",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is word error rate based on?",
+      "options": [
+        "Correctly classified images",
+        "Number of neural layers",
+        "Mean squared audio amplitude",
+        "Substitutions, deletions and insertions relative to reference words"
+      ],
+      "answer": 3,
+      "explanation": "WER is (S + D + I) divided by the number of reference words.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "040",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a key benefit of transfer learning?",
+      "options": [
+        "Remove the need for labels in every task",
+        "Guarantee no bias",
+        "Avoid all evaluation",
+        "Reuse representations learned on a related large dataset"
+      ],
+      "answer": 3,
+      "explanation": "Pretrained representations can reduce data and compute needs for downstream tasks.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "041",
+      "question": "During an implementation review, a learner is asked: What is the primary role of an activation function in a neural network?",
+      "options": [
+        "Introduce non-linearity",
+        "Split data into batches",
+        "Calculate the learning rate",
+        "Normalise the training labels"
+      ],
+      "answer": 0,
+      "explanation": "Without non-linear activations, stacked layers collapse to an equivalent linear transformation.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "042",
+      "question": "Which choice best reflects the principle behind the following concept? Which component stores the learnable parameters of a dense neural network?",
+      "options": [
+        "Weights and biases",
+        "Labels and predictions",
+        "Epochs and batches",
+        "Loss curves"
+      ],
+      "answer": 0,
+      "explanation": "Weights and biases are adjusted during training to minimise the loss function.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "043",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does backpropagation calculate?",
+      "options": [
+        "The number of hidden layers",
+        "The test-set accuracy only",
+        "The order of training examples",
+        "Gradients of the loss with respect to parameters"
+      ],
+      "answer": 3,
+      "explanation": "Backpropagation applies the chain rule to compute parameter gradients efficiently.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "044",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Which optimiser adapts learning rates for individual parameters using running estimates of gradients and squared gradients?",
+      "options": [
+        "Apriori",
+        "PCA",
+        "Adam",
+        "K-means"
+      ],
+      "answer": 2,
+      "explanation": "Adam combines momentum-like first-moment estimates with second-moment estimates.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "045",
+      "question": "During an implementation review, a learner is asked: What is the main purpose of dropout?",
+      "options": [
+        "Guarantee zero training error",
+        "Reduce overfitting by randomly disabling units during training",
+        "Increase image resolution",
+        "Replace the loss function"
+      ],
+      "answer": 1,
+      "explanation": "Dropout discourages co-adaptation and acts as a regularisation technique.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "046",
+      "question": "Which choice best reflects the principle behind the following concept? What does an epoch represent?",
+      "options": [
+        "A single prediction",
+        "One complete pass through the training dataset",
+        "One update to a single weight",
+        "The validation dataset size"
+      ],
+      "answer": 1,
+      "explanation": "An epoch means the model has processed every training example once.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "047",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? Which architecture is especially suited to local spatial patterns in images?",
+      "options": [
+        "Convolutional Neural Network",
+        "K-means",
+        "Naive Bayes",
+        "Linear regression"
+      ],
+      "answer": 0,
+      "explanation": "Convolutional filters learn local features such as edges, textures and shapes.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "048",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Why are LSTM networks useful for sequential data?",
+      "options": [
+        "They remove the need for training data",
+        "They guarantee stationarity",
+        "They only support images",
+        "Gates help retain or discard information over time"
+      ],
+      "answer": 3,
+      "explanation": "LSTM gates regulate information flow and help mitigate vanishing gradients.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "049",
+      "question": "During an implementation review, a learner is asked: What is the purpose of a validation set?",
+      "options": [
+        "Tune model choices without using the final test set",
+        "Calculate labels automatically",
+        "Train the model twice",
+        "Replace all training data"
+      ],
+      "answer": 0,
+      "explanation": "Validation data supports model selection and hyperparameter tuning.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "050",
+      "question": "Which choice best reflects the principle behind the following concept? For demand forecasting, why can time-based splitting be preferable to random splitting?",
+      "options": [
+        "It increases the number of observations",
+        "It guarantees lower error",
+        "It removes seasonality",
+        "It preserves chronological order and reduces future-data leakage"
+      ],
+      "answer": 3,
+      "explanation": "A chronological split better simulates forecasting future periods from past observations.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "051",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does MAE measure?",
+      "options": [
+        "Average squared prediction error",
+        "Explained variance only",
+        "Percentage of correct classes",
+        "Average absolute prediction error"
+      ],
+      "answer": 3,
+      "explanation": "MAE averages the absolute differences between actual and predicted values.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "052",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a common risk when using future promotions as a feature in historical demand forecasts?",
+      "options": [
+        "Tokenisation",
+        "Under-sampling",
+        "Image aliasing",
+        "Data leakage"
+      ],
+      "answer": 3,
+      "explanation": "A feature unavailable at forecast time leaks future information into training.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "053",
+      "question": "During an implementation review, a learner is asked: Which metric penalises large forecast errors more strongly than MAE?",
+      "options": [
+        "Accuracy",
+        "RMSE",
+        "Median",
+        "Recall"
+      ],
+      "answer": 1,
+      "explanation": "Squaring errors before averaging makes RMSE more sensitive to large misses.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "054",
+      "question": "Which choice best reflects the principle behind the following concept? What is teacher forcing commonly used for?",
+      "options": [
+        "Selecting image crops",
+        "Clustering speech samples",
+        "Reducing dataset dimensions",
+        "Training sequence models with the true previous target as input"
+      ],
+      "answer": 3,
+      "explanation": "Teacher forcing can stabilise sequence training by feeding ground-truth prior outputs.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "055",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is an attention mechanism designed to do?",
+      "options": [
+        "Convert regression into clustering",
+        "Delete all hidden states",
+        "Weight the relevance of different input positions",
+        "Set the batch size"
+      ],
+      "answer": 2,
+      "explanation": "Attention lets a model focus on the most relevant parts of an input sequence.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "056",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? In speech recognition, what is an acoustic model responsible for?",
+      "options": [
+        "Choosing a user interface colour",
+        "Relating audio features to phonetic or subword units",
+        "Compressing database tables",
+        "Ranking products"
+      ],
+      "answer": 1,
+      "explanation": "Acoustic modelling maps acoustic evidence to linguistic units.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "057",
+      "question": "During an implementation review, a learner is asked: What does a spectrogram display?",
+      "options": [
+        "Only the speaker's identity",
+        "Signal energy across time and frequency",
+        "A transcript with punctuation",
+        "A list of model weights"
+      ],
+      "answer": 1,
+      "explanation": "A spectrogram represents how frequency content changes over time.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "058",
+      "question": "Which choice best reflects the principle behind the following concept? Why is a mel scale used in many speech systems?",
+      "options": [
+        "It approximates human frequency perception",
+        "It guarantees speaker independence",
+        "It converts audio to text directly",
+        "It removes all background noise"
+      ],
+      "answer": 0,
+      "explanation": "Mel spacing allocates frequency resolution in a perceptually motivated way.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "059",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is word error rate based on?",
+      "options": [
+        "Mean squared audio amplitude",
+        "Substitutions, deletions and insertions relative to reference words",
+        "Number of neural layers",
+        "Correctly classified images"
+      ],
+      "answer": 1,
+      "explanation": "WER is (S + D + I) divided by the number of reference words.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "060",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a key benefit of transfer learning?",
+      "options": [
+        "Remove the need for labels in every task",
+        "Guarantee no bias",
+        "Reuse representations learned on a related large dataset",
+        "Avoid all evaluation"
+      ],
+      "answer": 2,
+      "explanation": "Pretrained representations can reduce data and compute needs for downstream tasks.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "061",
+      "question": "During an implementation review, a learner is asked: What is the primary role of an activation function in a neural network?",
+      "options": [
+        "Introduce non-linearity",
+        "Split data into batches",
+        "Calculate the learning rate",
+        "Normalise the training labels"
+      ],
+      "answer": 0,
+      "explanation": "Without non-linear activations, stacked layers collapse to an equivalent linear transformation.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "062",
+      "question": "Which choice best reflects the principle behind the following concept? Which component stores the learnable parameters of a dense neural network?",
+      "options": [
+        "Loss curves",
+        "Labels and predictions",
+        "Weights and biases",
+        "Epochs and batches"
+      ],
+      "answer": 2,
+      "explanation": "Weights and biases are adjusted during training to minimise the loss function.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "063",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does backpropagation calculate?",
+      "options": [
+        "The number of hidden layers",
+        "The test-set accuracy only",
+        "The order of training examples",
+        "Gradients of the loss with respect to parameters"
+      ],
+      "answer": 3,
+      "explanation": "Backpropagation applies the chain rule to compute parameter gradients efficiently.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "064",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Which optimiser adapts learning rates for individual parameters using running estimates of gradients and squared gradients?",
+      "options": [
+        "Adam",
+        "K-means",
+        "PCA",
+        "Apriori"
+      ],
+      "answer": 0,
+      "explanation": "Adam combines momentum-like first-moment estimates with second-moment estimates.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "065",
+      "question": "During an implementation review, a learner is asked: What is the main purpose of dropout?",
+      "options": [
+        "Replace the loss function",
+        "Guarantee zero training error",
+        "Reduce overfitting by randomly disabling units during training",
+        "Increase image resolution"
+      ],
+      "answer": 2,
+      "explanation": "Dropout discourages co-adaptation and acts as a regularisation technique.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "066",
+      "question": "Which choice best reflects the principle behind the following concept? What does an epoch represent?",
+      "options": [
+        "The validation dataset size",
+        "One complete pass through the training dataset",
+        "One update to a single weight",
+        "A single prediction"
+      ],
+      "answer": 1,
+      "explanation": "An epoch means the model has processed every training example once.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "067",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? Which architecture is especially suited to local spatial patterns in images?",
+      "options": [
+        "Linear regression",
+        "K-means",
+        "Convolutional Neural Network",
+        "Naive Bayes"
+      ],
+      "answer": 2,
+      "explanation": "Convolutional filters learn local features such as edges, textures and shapes.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "068",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Why are LSTM networks useful for sequential data?",
+      "options": [
+        "Gates help retain or discard information over time",
+        "They guarantee stationarity",
+        "They remove the need for training data",
+        "They only support images"
+      ],
+      "answer": 0,
+      "explanation": "LSTM gates regulate information flow and help mitigate vanishing gradients.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "069",
+      "question": "During an implementation review, a learner is asked: What is the purpose of a validation set?",
+      "options": [
+        "Train the model twice",
+        "Replace all training data",
+        "Tune model choices without using the final test set",
+        "Calculate labels automatically"
+      ],
+      "answer": 2,
+      "explanation": "Validation data supports model selection and hyperparameter tuning.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "070",
+      "question": "Which choice best reflects the principle behind the following concept? For demand forecasting, why can time-based splitting be preferable to random splitting?",
+      "options": [
+        "It removes seasonality",
+        "It guarantees lower error",
+        "It preserves chronological order and reduces future-data leakage",
+        "It increases the number of observations"
+      ],
+      "answer": 2,
+      "explanation": "A chronological split better simulates forecasting future periods from past observations.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "071",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does MAE measure?",
+      "options": [
+        "Percentage of correct classes",
+        "Average squared prediction error",
+        "Average absolute prediction error",
+        "Explained variance only"
+      ],
+      "answer": 2,
+      "explanation": "MAE averages the absolute differences between actual and predicted values.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "072",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a common risk when using future promotions as a feature in historical demand forecasts?",
+      "options": [
+        "Image aliasing",
+        "Tokenisation",
+        "Under-sampling",
+        "Data leakage"
+      ],
+      "answer": 3,
+      "explanation": "A feature unavailable at forecast time leaks future information into training.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "073",
+      "question": "During an implementation review, a learner is asked: Which metric penalises large forecast errors more strongly than MAE?",
+      "options": [
+        "Accuracy",
+        "Recall",
+        "RMSE",
+        "Median"
+      ],
+      "answer": 2,
+      "explanation": "Squaring errors before averaging makes RMSE more sensitive to large misses.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "074",
+      "question": "Which choice best reflects the principle behind the following concept? What is teacher forcing commonly used for?",
+      "options": [
+        "Training sequence models with the true previous target as input",
+        "Reducing dataset dimensions",
+        "Clustering speech samples",
+        "Selecting image crops"
+      ],
+      "answer": 0,
+      "explanation": "Teacher forcing can stabilise sequence training by feeding ground-truth prior outputs.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "075",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is an attention mechanism designed to do?",
+      "options": [
+        "Convert regression into clustering",
+        "Delete all hidden states",
+        "Weight the relevance of different input positions",
+        "Set the batch size"
+      ],
+      "answer": 2,
+      "explanation": "Attention lets a model focus on the most relevant parts of an input sequence.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "076",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? In speech recognition, what is an acoustic model responsible for?",
+      "options": [
+        "Choosing a user interface colour",
+        "Relating audio features to phonetic or subword units",
+        "Compressing database tables",
+        "Ranking products"
+      ],
+      "answer": 1,
+      "explanation": "Acoustic modelling maps acoustic evidence to linguistic units.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "077",
+      "question": "During an implementation review, a learner is asked: What does a spectrogram display?",
+      "options": [
+        "Signal energy across time and frequency",
+        "A list of model weights",
+        "Only the speaker's identity",
+        "A transcript with punctuation"
+      ],
+      "answer": 0,
+      "explanation": "A spectrogram represents how frequency content changes over time.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "078",
+      "question": "Which choice best reflects the principle behind the following concept? Why is a mel scale used in many speech systems?",
+      "options": [
+        "It approximates human frequency perception",
+        "It guarantees speaker independence",
+        "It converts audio to text directly",
+        "It removes all background noise"
+      ],
+      "answer": 0,
+      "explanation": "Mel spacing allocates frequency resolution in a perceptually motivated way.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "079",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is word error rate based on?",
+      "options": [
+        "Correctly classified images",
+        "Mean squared audio amplitude",
+        "Substitutions, deletions and insertions relative to reference words",
+        "Number of neural layers"
+      ],
+      "answer": 2,
+      "explanation": "WER is (S + D + I) divided by the number of reference words.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "080",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a key benefit of transfer learning?",
+      "options": [
+        "Remove the need for labels in every task",
+        "Avoid all evaluation",
+        "Guarantee no bias",
+        "Reuse representations learned on a related large dataset"
+      ],
+      "answer": 3,
+      "explanation": "Pretrained representations can reduce data and compute needs for downstream tasks.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "081",
+      "question": "During an implementation review, a learner is asked: What is the primary role of an activation function in a neural network?",
+      "options": [
+        "Normalise the training labels",
+        "Introduce non-linearity",
+        "Calculate the learning rate",
+        "Split data into batches"
+      ],
+      "answer": 1,
+      "explanation": "Without non-linear activations, stacked layers collapse to an equivalent linear transformation.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "082",
+      "question": "Which choice best reflects the principle behind the following concept? Which component stores the learnable parameters of a dense neural network?",
+      "options": [
+        "Labels and predictions",
+        "Loss curves",
+        "Epochs and batches",
+        "Weights and biases"
+      ],
+      "answer": 3,
+      "explanation": "Weights and biases are adjusted during training to minimise the loss function.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "083",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does backpropagation calculate?",
+      "options": [
+        "The number of hidden layers",
+        "The order of training examples",
+        "The test-set accuracy only",
+        "Gradients of the loss with respect to parameters"
+      ],
+      "answer": 3,
+      "explanation": "Backpropagation applies the chain rule to compute parameter gradients efficiently.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "084",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Which optimiser adapts learning rates for individual parameters using running estimates of gradients and squared gradients?",
+      "options": [
+        "Apriori",
+        "PCA",
+        "Adam",
+        "K-means"
+      ],
+      "answer": 2,
+      "explanation": "Adam combines momentum-like first-moment estimates with second-moment estimates.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "085",
+      "question": "During an implementation review, a learner is asked: What is the main purpose of dropout?",
+      "options": [
+        "Replace the loss function",
+        "Increase image resolution",
+        "Reduce overfitting by randomly disabling units during training",
+        "Guarantee zero training error"
+      ],
+      "answer": 2,
+      "explanation": "Dropout discourages co-adaptation and acts as a regularisation technique.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "086",
+      "question": "Which choice best reflects the principle behind the following concept? What does an epoch represent?",
+      "options": [
+        "The validation dataset size",
+        "One update to a single weight",
+        "One complete pass through the training dataset",
+        "A single prediction"
+      ],
+      "answer": 2,
+      "explanation": "An epoch means the model has processed every training example once.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "087",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? Which architecture is especially suited to local spatial patterns in images?",
+      "options": [
+        "Convolutional Neural Network",
+        "K-means",
+        "Naive Bayes",
+        "Linear regression"
+      ],
+      "answer": 0,
+      "explanation": "Convolutional filters learn local features such as edges, textures and shapes.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "088",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Why are LSTM networks useful for sequential data?",
+      "options": [
+        "Gates help retain or discard information over time",
+        "They only support images",
+        "They guarantee stationarity",
+        "They remove the need for training data"
+      ],
+      "answer": 0,
+      "explanation": "LSTM gates regulate information flow and help mitigate vanishing gradients.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "089",
+      "question": "During an implementation review, a learner is asked: What is the purpose of a validation set?",
+      "options": [
+        "Replace all training data",
+        "Calculate labels automatically",
+        "Train the model twice",
+        "Tune model choices without using the final test set"
+      ],
+      "answer": 3,
+      "explanation": "Validation data supports model selection and hyperparameter tuning.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "090",
+      "question": "Which choice best reflects the principle behind the following concept? For demand forecasting, why can time-based splitting be preferable to random splitting?",
+      "options": [
+        "It increases the number of observations",
+        "It guarantees lower error",
+        "It removes seasonality",
+        "It preserves chronological order and reduces future-data leakage"
+      ],
+      "answer": 3,
+      "explanation": "A chronological split better simulates forecasting future periods from past observations.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "091",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does MAE measure?",
+      "options": [
+        "Explained variance only",
+        "Percentage of correct classes",
+        "Average absolute prediction error",
+        "Average squared prediction error"
+      ],
+      "answer": 2,
+      "explanation": "MAE averages the absolute differences between actual and predicted values.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "092",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a common risk when using future promotions as a feature in historical demand forecasts?",
+      "options": [
+        "Under-sampling",
+        "Tokenisation",
+        "Image aliasing",
+        "Data leakage"
+      ],
+      "answer": 3,
+      "explanation": "A feature unavailable at forecast time leaks future information into training.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "093",
+      "question": "During an implementation review, a learner is asked: Which metric penalises large forecast errors more strongly than MAE?",
+      "options": [
+        "Median",
+        "Recall",
+        "RMSE",
+        "Accuracy"
+      ],
+      "answer": 2,
+      "explanation": "Squaring errors before averaging makes RMSE more sensitive to large misses.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "094",
+      "question": "Which choice best reflects the principle behind the following concept? What is teacher forcing commonly used for?",
+      "options": [
+        "Training sequence models with the true previous target as input",
+        "Reducing dataset dimensions",
+        "Clustering speech samples",
+        "Selecting image crops"
+      ],
+      "answer": 0,
+      "explanation": "Teacher forcing can stabilise sequence training by feeding ground-truth prior outputs.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "095",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is an attention mechanism designed to do?",
+      "options": [
+        "Weight the relevance of different input positions",
+        "Delete all hidden states",
+        "Set the batch size",
+        "Convert regression into clustering"
+      ],
+      "answer": 0,
+      "explanation": "Attention lets a model focus on the most relevant parts of an input sequence.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "096",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? In speech recognition, what is an acoustic model responsible for?",
+      "options": [
+        "Ranking products",
+        "Relating audio features to phonetic or subword units",
+        "Compressing database tables",
+        "Choosing a user interface colour"
+      ],
+      "answer": 1,
+      "explanation": "Acoustic modelling maps acoustic evidence to linguistic units.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "097",
+      "question": "During an implementation review, a learner is asked: What does a spectrogram display?",
+      "options": [
+        "A list of model weights",
+        "A transcript with punctuation",
+        "Signal energy across time and frequency",
+        "Only the speaker's identity"
+      ],
+      "answer": 2,
+      "explanation": "A spectrogram represents how frequency content changes over time.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "098",
+      "question": "Which choice best reflects the principle behind the following concept? Why is a mel scale used in many speech systems?",
+      "options": [
+        "It guarantees speaker independence",
+        "It converts audio to text directly",
+        "It removes all background noise",
+        "It approximates human frequency perception"
+      ],
+      "answer": 3,
+      "explanation": "Mel spacing allocates frequency resolution in a perceptually motivated way.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "099",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is word error rate based on?",
+      "options": [
+        "Correctly classified images",
+        "Mean squared audio amplitude",
+        "Number of neural layers",
+        "Substitutions, deletions and insertions relative to reference words"
+      ],
+      "answer": 3,
+      "explanation": "WER is (S + D + I) divided by the number of reference words.",
+      "topic": "Deep Learning Algorithms"
+    },
+    {
+      "id": "100",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a key benefit of transfer learning?",
+      "options": [
+        "Guarantee no bias",
+        "Remove the need for labels in every task",
+        "Reuse representations learned on a related large dataset",
+        "Avoid all evaluation"
+      ],
+      "answer": 2,
+      "explanation": "Pretrained representations can reduce data and compute needs for downstream tasks.",
+      "topic": "Deep Learning Algorithms"
+    }
+  ],
+  "Module 2 – Applications of AI/ML": [
+    {
+      "id": "001",
+      "question": "What is the main objective of sentiment analysis?",
+      "options": [
+        "Identify opinions or emotional polarity in text",
+        "Generate random text",
+        "Detect image edges",
+        "Translate every sentence"
+      ],
+      "answer": 0,
+      "explanation": "Sentiment analysis classifies or scores expressed opinions, often as positive, negative or neutral.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "002",
+      "question": "Why is context important in sentiment analysis?",
+      "options": [
+        "The same word can express different sentiment in different contexts",
+        "It eliminates sarcasm",
+        "It always increases vocabulary size",
+        "It makes labels unnecessary"
+      ],
+      "answer": 0,
+      "explanation": "Context helps disambiguate words, negation, domain meaning and conversational intent.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "003",
+      "question": "Which phrase is an example of negation that can reverse sentiment?",
+      "options": [
+        "Helpful staff",
+        "Very helpful",
+        "Helpful service",
+        "Not very helpful"
+      ],
+      "answer": 3,
+      "explanation": "Negation changes the polarity of the phrase and must be modelled in context.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "004",
+      "question": "What is aspect-based sentiment analysis?",
+      "options": [
+        "Count all words equally",
+        "Detect the language only",
+        "Summarise a document without sentiment",
+        "Assign sentiment to specific product or service aspects"
+      ],
+      "answer": 3,
+      "explanation": "It separates opinions about aspects such as price, delivery and quality.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "005",
+      "question": "What is a common challenge with sarcasm detection?",
+      "options": [
+        "It requires only image pixels",
+        "Literal wording may conflict with intended meaning",
+        "It is solved by stemming alone",
+        "Sarcasm contains no language"
+      ],
+      "answer": 1,
+      "explanation": "Sarcasm often relies on pragmatics, context and world knowledge.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "006",
+      "question": "What does precision measure in binary classification?",
+      "options": [
+        "True negatives divided by all examples",
+        "True positives divided by predicted positives",
+        "True positives divided by actual positives",
+        "Correct predictions divided by features"
+      ],
+      "answer": 1,
+      "explanation": "Precision measures how many positive predictions are actually positive.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "007",
+      "question": "When is recall especially important?",
+      "options": [
+        "When false positives are the only concern",
+        "When no positive cases exist",
+        "When missing actual positive cases is costly",
+        "When labels are unavailable"
+      ],
+      "answer": 2,
+      "explanation": "Recall focuses on capturing the actual positive cases.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "008",
+      "question": "What is a chatbot intent?",
+      "options": [
+        "The goal or action the user wants to accomplish",
+        "The user's browser type",
+        "A database password",
+        "A random response template"
+      ],
+      "answer": 0,
+      "explanation": "Intent classification maps utterances to goals such as booking or checking status.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "009",
+      "question": "What is an entity in a task-oriented chatbot?",
+      "options": [
+        "A chatbot colour theme",
+        "A training epoch",
+        "A relevant value extracted from the user's message",
+        "A neural network layer"
+      ],
+      "answer": 2,
+      "explanation": "Entities capture details such as dates, locations, product names or account types.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "010",
+      "question": "Why should a chatbot provide a fallback response?",
+      "options": [
+        "To recover gracefully when it cannot understand or complete a request",
+        "To hide system errors",
+        "To avoid answering all questions",
+        "To repeat the same answer indefinitely"
+      ],
+      "answer": 0,
+      "explanation": "A useful fallback clarifies the request or routes the user to a human.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "011",
+      "question": "What is a key chatbot handoff best practice?",
+      "options": [
+        "Erase the conversation before transfer",
+        "Ask the user to repeat everything",
+        "Never disclose that a handoff is occurring",
+        "Transfer relevant conversation context to the human agent"
+      ],
+      "answer": 3,
+      "explanation": "Context-aware handoff reduces friction and prevents users repeating information.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "012",
+      "question": "What is collaborative filtering based on?",
+      "options": [
+        "Only product descriptions",
+        "Only image dimensions",
+        "Random item selection",
+        "Patterns in user-item interactions"
+      ],
+      "answer": 3,
+      "explanation": "Collaborative filtering learns preferences from behaviour of users and items.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "013",
+      "question": "What is the cold-start problem in recommender systems?",
+      "options": [
+        "Slow image loading",
+        "Too many user passwords",
+        "Limited interaction data for new users or items",
+        "Excessive model depth"
+      ],
+      "answer": 2,
+      "explanation": "New users and items lack historical interactions needed by collaborative methods.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "014",
+      "question": "What is a content-based recommender likely to use?",
+      "options": [
+        "Item attributes and a user's profile of interests",
+        "Only other users' ratings",
+        "Randomised labels",
+        "Network latency"
+      ],
+      "answer": 0,
+      "explanation": "Content-based methods match item features to a user's demonstrated preferences.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "015",
+      "question": "What does recommendation diversity aim to improve?",
+      "options": [
+        "The number of database columns",
+        "The speed of tokenisation",
+        "Training loss only",
+        "Variety among recommended items"
+      ],
+      "answer": 3,
+      "explanation": "Diversity reduces repetitive lists and exposes users to different relevant choices.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "016",
+      "question": "What is matrix factorisation used for in recommendation?",
+      "options": [
+        "Resize product images",
+        "Represent users and items in a shared latent-factor space",
+        "Encrypt passwords",
+        "Detect spoken language"
+      ],
+      "answer": 1,
+      "explanation": "Latent factors capture hidden preference dimensions from interaction data.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "017",
+      "question": "What is image classification?",
+      "options": [
+        "Assigning an image to one or more predefined categories",
+        "Generating a spoken transcript",
+        "Estimating database joins",
+        "Sorting text alphabetically"
+      ],
+      "answer": 0,
+      "explanation": "A classifier predicts category labels from image content.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "018",
+      "question": "What does object detection provide beyond image classification?",
+      "options": [
+        "A speech transcript",
+        "Only one label for the whole image",
+        "Object locations, often bounding boxes, as well as classes",
+        "A list of user preferences"
+      ],
+      "answer": 2,
+      "explanation": "Detection identifies and localises multiple objects within an image.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "019",
+      "question": "What is image segmentation?",
+      "options": [
+        "Assigning one label to an entire dataset",
+        "Converting speech to text",
+        "Ranking search results",
+        "Assigning labels to pixels or regions"
+      ],
+      "answer": 3,
+      "explanation": "Segmentation provides pixel-level or region-level delineation.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "020",
+      "question": "What is a spectrogram commonly used for in audio ML?",
+      "options": [
+        "Generate database indexes",
+        "Visualise frequency content over time",
+        "Calculate image bounding boxes",
+        "Store customer passwords"
+      ],
+      "answer": 1,
+      "explanation": "Spectrograms expose time-frequency patterns useful in speech and sound tasks.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "021",
+      "question": "During an implementation review, a learner is asked: What is the main objective of sentiment analysis?",
+      "options": [
+        "Generate random text",
+        "Detect image edges",
+        "Identify opinions or emotional polarity in text",
+        "Translate every sentence"
+      ],
+      "answer": 2,
+      "explanation": "Sentiment analysis classifies or scores expressed opinions, often as positive, negative or neutral.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "022",
+      "question": "Which choice best reflects the principle behind the following concept? Why is context important in sentiment analysis?",
+      "options": [
+        "It eliminates sarcasm",
+        "The same word can express different sentiment in different contexts",
+        "It makes labels unnecessary",
+        "It always increases vocabulary size"
+      ],
+      "answer": 1,
+      "explanation": "Context helps disambiguate words, negation, domain meaning and conversational intent.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "023",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? Which phrase is an example of negation that can reverse sentiment?",
+      "options": [
+        "Helpful staff",
+        "Helpful service",
+        "Not very helpful",
+        "Very helpful"
+      ],
+      "answer": 2,
+      "explanation": "Negation changes the polarity of the phrase and must be modelled in context.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "024",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is aspect-based sentiment analysis?",
+      "options": [
+        "Summarise a document without sentiment",
+        "Detect the language only",
+        "Count all words equally",
+        "Assign sentiment to specific product or service aspects"
+      ],
+      "answer": 3,
+      "explanation": "It separates opinions about aspects such as price, delivery and quality.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "025",
+      "question": "During an implementation review, a learner is asked: What is a common challenge with sarcasm detection?",
+      "options": [
+        "Sarcasm contains no language",
+        "It requires only image pixels",
+        "It is solved by stemming alone",
+        "Literal wording may conflict with intended meaning"
+      ],
+      "answer": 3,
+      "explanation": "Sarcasm often relies on pragmatics, context and world knowledge.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "026",
+      "question": "Which choice best reflects the principle behind the following concept? What does precision measure in binary classification?",
+      "options": [
+        "True positives divided by actual positives",
+        "Correct predictions divided by features",
+        "True negatives divided by all examples",
+        "True positives divided by predicted positives"
+      ],
+      "answer": 3,
+      "explanation": "Precision measures how many positive predictions are actually positive.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "027",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? When is recall especially important?",
+      "options": [
+        "When no positive cases exist",
+        "When labels are unavailable",
+        "When missing actual positive cases is costly",
+        "When false positives are the only concern"
+      ],
+      "answer": 2,
+      "explanation": "Recall focuses on capturing the actual positive cases.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "028",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a chatbot intent?",
+      "options": [
+        "A random response template",
+        "The goal or action the user wants to accomplish",
+        "The user's browser type",
+        "A database password"
+      ],
+      "answer": 1,
+      "explanation": "Intent classification maps utterances to goals such as booking or checking status.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "029",
+      "question": "During an implementation review, a learner is asked: What is an entity in a task-oriented chatbot?",
+      "options": [
+        "A neural network layer",
+        "A chatbot colour theme",
+        "A relevant value extracted from the user's message",
+        "A training epoch"
+      ],
+      "answer": 2,
+      "explanation": "Entities capture details such as dates, locations, product names or account types.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "030",
+      "question": "Which choice best reflects the principle behind the following concept? Why should a chatbot provide a fallback response?",
+      "options": [
+        "To hide system errors",
+        "To repeat the same answer indefinitely",
+        "To avoid answering all questions",
+        "To recover gracefully when it cannot understand or complete a request"
+      ],
+      "answer": 3,
+      "explanation": "A useful fallback clarifies the request or routes the user to a human.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "031",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a key chatbot handoff best practice?",
+      "options": [
+        "Erase the conversation before transfer",
+        "Never disclose that a handoff is occurring",
+        "Transfer relevant conversation context to the human agent",
+        "Ask the user to repeat everything"
+      ],
+      "answer": 2,
+      "explanation": "Context-aware handoff reduces friction and prevents users repeating information.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "032",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is collaborative filtering based on?",
+      "options": [
+        "Only product descriptions",
+        "Patterns in user-item interactions",
+        "Random item selection",
+        "Only image dimensions"
+      ],
+      "answer": 1,
+      "explanation": "Collaborative filtering learns preferences from behaviour of users and items.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "033",
+      "question": "During an implementation review, a learner is asked: What is the cold-start problem in recommender systems?",
+      "options": [
+        "Slow image loading",
+        "Too many user passwords",
+        "Excessive model depth",
+        "Limited interaction data for new users or items"
+      ],
+      "answer": 3,
+      "explanation": "New users and items lack historical interactions needed by collaborative methods.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "034",
+      "question": "Which choice best reflects the principle behind the following concept? What is a content-based recommender likely to use?",
+      "options": [
+        "Randomised labels",
+        "Network latency",
+        "Item attributes and a user's profile of interests",
+        "Only other users' ratings"
+      ],
+      "answer": 2,
+      "explanation": "Content-based methods match item features to a user's demonstrated preferences.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "035",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does recommendation diversity aim to improve?",
+      "options": [
+        "The number of database columns",
+        "The speed of tokenisation",
+        "Variety among recommended items",
+        "Training loss only"
+      ],
+      "answer": 2,
+      "explanation": "Diversity reduces repetitive lists and exposes users to different relevant choices.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "036",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is matrix factorisation used for in recommendation?",
+      "options": [
+        "Resize product images",
+        "Encrypt passwords",
+        "Detect spoken language",
+        "Represent users and items in a shared latent-factor space"
+      ],
+      "answer": 3,
+      "explanation": "Latent factors capture hidden preference dimensions from interaction data.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "037",
+      "question": "During an implementation review, a learner is asked: What is image classification?",
+      "options": [
+        "Sorting text alphabetically",
+        "Generating a spoken transcript",
+        "Estimating database joins",
+        "Assigning an image to one or more predefined categories"
+      ],
+      "answer": 3,
+      "explanation": "A classifier predicts category labels from image content.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "038",
+      "question": "Which choice best reflects the principle behind the following concept? What does object detection provide beyond image classification?",
+      "options": [
+        "A list of user preferences",
+        "A speech transcript",
+        "Only one label for the whole image",
+        "Object locations, often bounding boxes, as well as classes"
+      ],
+      "answer": 3,
+      "explanation": "Detection identifies and localises multiple objects within an image.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "039",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is image segmentation?",
+      "options": [
+        "Converting speech to text",
+        "Assigning one label to an entire dataset",
+        "Assigning labels to pixels or regions",
+        "Ranking search results"
+      ],
+      "answer": 2,
+      "explanation": "Segmentation provides pixel-level or region-level delineation.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "040",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a spectrogram commonly used for in audio ML?",
+      "options": [
+        "Calculate image bounding boxes",
+        "Generate database indexes",
+        "Store customer passwords",
+        "Visualise frequency content over time"
+      ],
+      "answer": 3,
+      "explanation": "Spectrograms expose time-frequency patterns useful in speech and sound tasks.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "041",
+      "question": "During an implementation review, a learner is asked: What is the main objective of sentiment analysis?",
+      "options": [
+        "Translate every sentence",
+        "Identify opinions or emotional polarity in text",
+        "Detect image edges",
+        "Generate random text"
+      ],
+      "answer": 1,
+      "explanation": "Sentiment analysis classifies or scores expressed opinions, often as positive, negative or neutral.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "042",
+      "question": "Which choice best reflects the principle behind the following concept? Why is context important in sentiment analysis?",
+      "options": [
+        "It makes labels unnecessary",
+        "It always increases vocabulary size",
+        "The same word can express different sentiment in different contexts",
+        "It eliminates sarcasm"
+      ],
+      "answer": 2,
+      "explanation": "Context helps disambiguate words, negation, domain meaning and conversational intent.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "043",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? Which phrase is an example of negation that can reverse sentiment?",
+      "options": [
+        "Helpful service",
+        "Not very helpful",
+        "Very helpful",
+        "Helpful staff"
+      ],
+      "answer": 1,
+      "explanation": "Negation changes the polarity of the phrase and must be modelled in context.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "044",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is aspect-based sentiment analysis?",
+      "options": [
+        "Summarise a document without sentiment",
+        "Count all words equally",
+        "Assign sentiment to specific product or service aspects",
+        "Detect the language only"
+      ],
+      "answer": 2,
+      "explanation": "It separates opinions about aspects such as price, delivery and quality.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "045",
+      "question": "During an implementation review, a learner is asked: What is a common challenge with sarcasm detection?",
+      "options": [
+        "It requires only image pixels",
+        "Sarcasm contains no language",
+        "Literal wording may conflict with intended meaning",
+        "It is solved by stemming alone"
+      ],
+      "answer": 2,
+      "explanation": "Sarcasm often relies on pragmatics, context and world knowledge.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "046",
+      "question": "Which choice best reflects the principle behind the following concept? What does precision measure in binary classification?",
+      "options": [
+        "True positives divided by predicted positives",
+        "True negatives divided by all examples",
+        "Correct predictions divided by features",
+        "True positives divided by actual positives"
+      ],
+      "answer": 0,
+      "explanation": "Precision measures how many positive predictions are actually positive.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "047",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? When is recall especially important?",
+      "options": [
+        "When no positive cases exist",
+        "When labels are unavailable",
+        "When false positives are the only concern",
+        "When missing actual positive cases is costly"
+      ],
+      "answer": 3,
+      "explanation": "Recall focuses on capturing the actual positive cases.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "048",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a chatbot intent?",
+      "options": [
+        "A database password",
+        "A random response template",
+        "The user's browser type",
+        "The goal or action the user wants to accomplish"
+      ],
+      "answer": 3,
+      "explanation": "Intent classification maps utterances to goals such as booking or checking status.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "049",
+      "question": "During an implementation review, a learner is asked: What is an entity in a task-oriented chatbot?",
+      "options": [
+        "A chatbot colour theme",
+        "A training epoch",
+        "A relevant value extracted from the user's message",
+        "A neural network layer"
+      ],
+      "answer": 2,
+      "explanation": "Entities capture details such as dates, locations, product names or account types.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "050",
+      "question": "Which choice best reflects the principle behind the following concept? Why should a chatbot provide a fallback response?",
+      "options": [
+        "To recover gracefully when it cannot understand or complete a request",
+        "To repeat the same answer indefinitely",
+        "To avoid answering all questions",
+        "To hide system errors"
+      ],
+      "answer": 0,
+      "explanation": "A useful fallback clarifies the request or routes the user to a human.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "051",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a key chatbot handoff best practice?",
+      "options": [
+        "Transfer relevant conversation context to the human agent",
+        "Ask the user to repeat everything",
+        "Never disclose that a handoff is occurring",
+        "Erase the conversation before transfer"
+      ],
+      "answer": 0,
+      "explanation": "Context-aware handoff reduces friction and prevents users repeating information.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "052",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is collaborative filtering based on?",
+      "options": [
+        "Random item selection",
+        "Only product descriptions",
+        "Only image dimensions",
+        "Patterns in user-item interactions"
+      ],
+      "answer": 3,
+      "explanation": "Collaborative filtering learns preferences from behaviour of users and items.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "053",
+      "question": "During an implementation review, a learner is asked: What is the cold-start problem in recommender systems?",
+      "options": [
+        "Slow image loading",
+        "Limited interaction data for new users or items",
+        "Excessive model depth",
+        "Too many user passwords"
+      ],
+      "answer": 1,
+      "explanation": "New users and items lack historical interactions needed by collaborative methods.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "054",
+      "question": "Which choice best reflects the principle behind the following concept? What is a content-based recommender likely to use?",
+      "options": [
+        "Only other users' ratings",
+        "Randomised labels",
+        "Network latency",
+        "Item attributes and a user's profile of interests"
+      ],
+      "answer": 3,
+      "explanation": "Content-based methods match item features to a user's demonstrated preferences.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "055",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does recommendation diversity aim to improve?",
+      "options": [
+        "The speed of tokenisation",
+        "Training loss only",
+        "Variety among recommended items",
+        "The number of database columns"
+      ],
+      "answer": 2,
+      "explanation": "Diversity reduces repetitive lists and exposes users to different relevant choices.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "056",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is matrix factorisation used for in recommendation?",
+      "options": [
+        "Encrypt passwords",
+        "Detect spoken language",
+        "Resize product images",
+        "Represent users and items in a shared latent-factor space"
+      ],
+      "answer": 3,
+      "explanation": "Latent factors capture hidden preference dimensions from interaction data.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "057",
+      "question": "During an implementation review, a learner is asked: What is image classification?",
+      "options": [
+        "Sorting text alphabetically",
+        "Generating a spoken transcript",
+        "Estimating database joins",
+        "Assigning an image to one or more predefined categories"
+      ],
+      "answer": 3,
+      "explanation": "A classifier predicts category labels from image content.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "058",
+      "question": "Which choice best reflects the principle behind the following concept? What does object detection provide beyond image classification?",
+      "options": [
+        "A speech transcript",
+        "Only one label for the whole image",
+        "Object locations, often bounding boxes, as well as classes",
+        "A list of user preferences"
+      ],
+      "answer": 2,
+      "explanation": "Detection identifies and localises multiple objects within an image.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "059",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is image segmentation?",
+      "options": [
+        "Assigning labels to pixels or regions",
+        "Converting speech to text",
+        "Assigning one label to an entire dataset",
+        "Ranking search results"
+      ],
+      "answer": 0,
+      "explanation": "Segmentation provides pixel-level or region-level delineation.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "060",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a spectrogram commonly used for in audio ML?",
+      "options": [
+        "Store customer passwords",
+        "Generate database indexes",
+        "Visualise frequency content over time",
+        "Calculate image bounding boxes"
+      ],
+      "answer": 2,
+      "explanation": "Spectrograms expose time-frequency patterns useful in speech and sound tasks.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "061",
+      "question": "During an implementation review, a learner is asked: What is the main objective of sentiment analysis?",
+      "options": [
+        "Translate every sentence",
+        "Detect image edges",
+        "Generate random text",
+        "Identify opinions or emotional polarity in text"
+      ],
+      "answer": 3,
+      "explanation": "Sentiment analysis classifies or scores expressed opinions, often as positive, negative or neutral.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "062",
+      "question": "Which choice best reflects the principle behind the following concept? Why is context important in sentiment analysis?",
+      "options": [
+        "It makes labels unnecessary",
+        "The same word can express different sentiment in different contexts",
+        "It always increases vocabulary size",
+        "It eliminates sarcasm"
+      ],
+      "answer": 1,
+      "explanation": "Context helps disambiguate words, negation, domain meaning and conversational intent.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "063",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? Which phrase is an example of negation that can reverse sentiment?",
+      "options": [
+        "Helpful service",
+        "Very helpful",
+        "Not very helpful",
+        "Helpful staff"
+      ],
+      "answer": 2,
+      "explanation": "Negation changes the polarity of the phrase and must be modelled in context.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "064",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is aspect-based sentiment analysis?",
+      "options": [
+        "Count all words equally",
+        "Assign sentiment to specific product or service aspects",
+        "Summarise a document without sentiment",
+        "Detect the language only"
+      ],
+      "answer": 1,
+      "explanation": "It separates opinions about aspects such as price, delivery and quality.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "065",
+      "question": "During an implementation review, a learner is asked: What is a common challenge with sarcasm detection?",
+      "options": [
+        "It requires only image pixels",
+        "It is solved by stemming alone",
+        "Sarcasm contains no language",
+        "Literal wording may conflict with intended meaning"
+      ],
+      "answer": 3,
+      "explanation": "Sarcasm often relies on pragmatics, context and world knowledge.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "066",
+      "question": "Which choice best reflects the principle behind the following concept? What does precision measure in binary classification?",
+      "options": [
+        "True positives divided by predicted positives",
+        "True positives divided by actual positives",
+        "True negatives divided by all examples",
+        "Correct predictions divided by features"
+      ],
+      "answer": 0,
+      "explanation": "Precision measures how many positive predictions are actually positive.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "067",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? When is recall especially important?",
+      "options": [
+        "When labels are unavailable",
+        "When no positive cases exist",
+        "When missing actual positive cases is costly",
+        "When false positives are the only concern"
+      ],
+      "answer": 2,
+      "explanation": "Recall focuses on capturing the actual positive cases.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "068",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a chatbot intent?",
+      "options": [
+        "The goal or action the user wants to accomplish",
+        "The user's browser type",
+        "A random response template",
+        "A database password"
+      ],
+      "answer": 0,
+      "explanation": "Intent classification maps utterances to goals such as booking or checking status.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "069",
+      "question": "During an implementation review, a learner is asked: What is an entity in a task-oriented chatbot?",
+      "options": [
+        "A training epoch",
+        "A relevant value extracted from the user's message",
+        "A chatbot colour theme",
+        "A neural network layer"
+      ],
+      "answer": 1,
+      "explanation": "Entities capture details such as dates, locations, product names or account types.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "070",
+      "question": "Which choice best reflects the principle behind the following concept? Why should a chatbot provide a fallback response?",
+      "options": [
+        "To recover gracefully when it cannot understand or complete a request",
+        "To avoid answering all questions",
+        "To hide system errors",
+        "To repeat the same answer indefinitely"
+      ],
+      "answer": 0,
+      "explanation": "A useful fallback clarifies the request or routes the user to a human.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "071",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a key chatbot handoff best practice?",
+      "options": [
+        "Erase the conversation before transfer",
+        "Never disclose that a handoff is occurring",
+        "Ask the user to repeat everything",
+        "Transfer relevant conversation context to the human agent"
+      ],
+      "answer": 3,
+      "explanation": "Context-aware handoff reduces friction and prevents users repeating information.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "072",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is collaborative filtering based on?",
+      "options": [
+        "Patterns in user-item interactions",
+        "Only product descriptions",
+        "Only image dimensions",
+        "Random item selection"
+      ],
+      "answer": 0,
+      "explanation": "Collaborative filtering learns preferences from behaviour of users and items.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "073",
+      "question": "During an implementation review, a learner is asked: What is the cold-start problem in recommender systems?",
+      "options": [
+        "Slow image loading",
+        "Excessive model depth",
+        "Limited interaction data for new users or items",
+        "Too many user passwords"
+      ],
+      "answer": 2,
+      "explanation": "New users and items lack historical interactions needed by collaborative methods.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "074",
+      "question": "Which choice best reflects the principle behind the following concept? What is a content-based recommender likely to use?",
+      "options": [
+        "Only other users' ratings",
+        "Randomised labels",
+        "Item attributes and a user's profile of interests",
+        "Network latency"
+      ],
+      "answer": 2,
+      "explanation": "Content-based methods match item features to a user's demonstrated preferences.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "075",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does recommendation diversity aim to improve?",
+      "options": [
+        "The speed of tokenisation",
+        "Training loss only",
+        "The number of database columns",
+        "Variety among recommended items"
+      ],
+      "answer": 3,
+      "explanation": "Diversity reduces repetitive lists and exposes users to different relevant choices.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "076",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is matrix factorisation used for in recommendation?",
+      "options": [
+        "Represent users and items in a shared latent-factor space",
+        "Encrypt passwords",
+        "Resize product images",
+        "Detect spoken language"
+      ],
+      "answer": 0,
+      "explanation": "Latent factors capture hidden preference dimensions from interaction data.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "077",
+      "question": "During an implementation review, a learner is asked: What is image classification?",
+      "options": [
+        "Estimating database joins",
+        "Generating a spoken transcript",
+        "Assigning an image to one or more predefined categories",
+        "Sorting text alphabetically"
+      ],
+      "answer": 2,
+      "explanation": "A classifier predicts category labels from image content.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "078",
+      "question": "Which choice best reflects the principle behind the following concept? What does object detection provide beyond image classification?",
+      "options": [
+        "A speech transcript",
+        "Only one label for the whole image",
+        "A list of user preferences",
+        "Object locations, often bounding boxes, as well as classes"
+      ],
+      "answer": 3,
+      "explanation": "Detection identifies and localises multiple objects within an image.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "079",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is image segmentation?",
+      "options": [
+        "Assigning labels to pixels or regions",
+        "Ranking search results",
+        "Assigning one label to an entire dataset",
+        "Converting speech to text"
+      ],
+      "answer": 0,
+      "explanation": "Segmentation provides pixel-level or region-level delineation.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "080",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a spectrogram commonly used for in audio ML?",
+      "options": [
+        "Generate database indexes",
+        "Visualise frequency content over time",
+        "Store customer passwords",
+        "Calculate image bounding boxes"
+      ],
+      "answer": 1,
+      "explanation": "Spectrograms expose time-frequency patterns useful in speech and sound tasks.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "081",
+      "question": "During an implementation review, a learner is asked: What is the main objective of sentiment analysis?",
+      "options": [
+        "Translate every sentence",
+        "Identify opinions or emotional polarity in text",
+        "Detect image edges",
+        "Generate random text"
+      ],
+      "answer": 1,
+      "explanation": "Sentiment analysis classifies or scores expressed opinions, often as positive, negative or neutral.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "082",
+      "question": "Which choice best reflects the principle behind the following concept? Why is context important in sentiment analysis?",
+      "options": [
+        "The same word can express different sentiment in different contexts",
+        "It always increases vocabulary size",
+        "It makes labels unnecessary",
+        "It eliminates sarcasm"
+      ],
+      "answer": 0,
+      "explanation": "Context helps disambiguate words, negation, domain meaning and conversational intent.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "083",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? Which phrase is an example of negation that can reverse sentiment?",
+      "options": [
+        "Very helpful",
+        "Helpful service",
+        "Not very helpful",
+        "Helpful staff"
+      ],
+      "answer": 2,
+      "explanation": "Negation changes the polarity of the phrase and must be modelled in context.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "084",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is aspect-based sentiment analysis?",
+      "options": [
+        "Count all words equally",
+        "Detect the language only",
+        "Assign sentiment to specific product or service aspects",
+        "Summarise a document without sentiment"
+      ],
+      "answer": 2,
+      "explanation": "It separates opinions about aspects such as price, delivery and quality.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "085",
+      "question": "During an implementation review, a learner is asked: What is a common challenge with sarcasm detection?",
+      "options": [
+        "Sarcasm contains no language",
+        "It requires only image pixels",
+        "Literal wording may conflict with intended meaning",
+        "It is solved by stemming alone"
+      ],
+      "answer": 2,
+      "explanation": "Sarcasm often relies on pragmatics, context and world knowledge.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "086",
+      "question": "Which choice best reflects the principle behind the following concept? What does precision measure in binary classification?",
+      "options": [
+        "True positives divided by actual positives",
+        "True positives divided by predicted positives",
+        "True negatives divided by all examples",
+        "Correct predictions divided by features"
+      ],
+      "answer": 1,
+      "explanation": "Precision measures how many positive predictions are actually positive.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "087",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? When is recall especially important?",
+      "options": [
+        "When missing actual positive cases is costly",
+        "When no positive cases exist",
+        "When false positives are the only concern",
+        "When labels are unavailable"
+      ],
+      "answer": 0,
+      "explanation": "Recall focuses on capturing the actual positive cases.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "088",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a chatbot intent?",
+      "options": [
+        "The user's browser type",
+        "A random response template",
+        "The goal or action the user wants to accomplish",
+        "A database password"
+      ],
+      "answer": 2,
+      "explanation": "Intent classification maps utterances to goals such as booking or checking status.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "089",
+      "question": "During an implementation review, a learner is asked: What is an entity in a task-oriented chatbot?",
+      "options": [
+        "A relevant value extracted from the user's message",
+        "A chatbot colour theme",
+        "A neural network layer",
+        "A training epoch"
+      ],
+      "answer": 0,
+      "explanation": "Entities capture details such as dates, locations, product names or account types.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "090",
+      "question": "Which choice best reflects the principle behind the following concept? Why should a chatbot provide a fallback response?",
+      "options": [
+        "To recover gracefully when it cannot understand or complete a request",
+        "To hide system errors",
+        "To avoid answering all questions",
+        "To repeat the same answer indefinitely"
+      ],
+      "answer": 0,
+      "explanation": "A useful fallback clarifies the request or routes the user to a human.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "091",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a key chatbot handoff best practice?",
+      "options": [
+        "Transfer relevant conversation context to the human agent",
+        "Ask the user to repeat everything",
+        "Erase the conversation before transfer",
+        "Never disclose that a handoff is occurring"
+      ],
+      "answer": 0,
+      "explanation": "Context-aware handoff reduces friction and prevents users repeating information.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "092",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is collaborative filtering based on?",
+      "options": [
+        "Only image dimensions",
+        "Patterns in user-item interactions",
+        "Random item selection",
+        "Only product descriptions"
+      ],
+      "answer": 1,
+      "explanation": "Collaborative filtering learns preferences from behaviour of users and items.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "093",
+      "question": "During an implementation review, a learner is asked: What is the cold-start problem in recommender systems?",
+      "options": [
+        "Excessive model depth",
+        "Too many user passwords",
+        "Slow image loading",
+        "Limited interaction data for new users or items"
+      ],
+      "answer": 3,
+      "explanation": "New users and items lack historical interactions needed by collaborative methods.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "094",
+      "question": "Which choice best reflects the principle behind the following concept? What is a content-based recommender likely to use?",
+      "options": [
+        "Item attributes and a user's profile of interests",
+        "Randomised labels",
+        "Network latency",
+        "Only other users' ratings"
+      ],
+      "answer": 0,
+      "explanation": "Content-based methods match item features to a user's demonstrated preferences.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "095",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does recommendation diversity aim to improve?",
+      "options": [
+        "The number of database columns",
+        "Variety among recommended items",
+        "Training loss only",
+        "The speed of tokenisation"
+      ],
+      "answer": 1,
+      "explanation": "Diversity reduces repetitive lists and exposes users to different relevant choices.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "096",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is matrix factorisation used for in recommendation?",
+      "options": [
+        "Resize product images",
+        "Represent users and items in a shared latent-factor space",
+        "Encrypt passwords",
+        "Detect spoken language"
+      ],
+      "answer": 1,
+      "explanation": "Latent factors capture hidden preference dimensions from interaction data.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "097",
+      "question": "During an implementation review, a learner is asked: What is image classification?",
+      "options": [
+        "Estimating database joins",
+        "Generating a spoken transcript",
+        "Sorting text alphabetically",
+        "Assigning an image to one or more predefined categories"
+      ],
+      "answer": 3,
+      "explanation": "A classifier predicts category labels from image content.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "098",
+      "question": "Which choice best reflects the principle behind the following concept? What does object detection provide beyond image classification?",
+      "options": [
+        "Object locations, often bounding boxes, as well as classes",
+        "A speech transcript",
+        "A list of user preferences",
+        "Only one label for the whole image"
+      ],
+      "answer": 0,
+      "explanation": "Detection identifies and localises multiple objects within an image.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "099",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is image segmentation?",
+      "options": [
+        "Ranking search results",
+        "Assigning one label to an entire dataset",
+        "Converting speech to text",
+        "Assigning labels to pixels or regions"
+      ],
+      "answer": 3,
+      "explanation": "Segmentation provides pixel-level or region-level delineation.",
+      "topic": "Applications of AI/ML"
+    },
+    {
+      "id": "100",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a spectrogram commonly used for in audio ML?",
+      "options": [
+        "Store customer passwords",
+        "Visualise frequency content over time",
+        "Generate database indexes",
+        "Calculate image bounding boxes"
+      ],
+      "answer": 1,
+      "explanation": "Spectrograms expose time-frequency patterns useful in speech and sound tasks.",
+      "topic": "Applications of AI/ML"
+    }
+  ],
+  "Module 3 – GenAI / AI in Cloud": [
+    {
+      "id": "001",
+      "question": "What is a foundation model?",
+      "options": [
+        "A model that only stores spreadsheets",
+        "A fixed rule-based chatbot",
+        "A database backup tool",
+        "A large model trained on broad data that can be adapted to many tasks"
+      ],
+      "answer": 3,
+      "explanation": "Foundation models learn broad representations and can be adapted through prompting or tuning.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "002",
+      "question": "What is a token in a language model?",
+      "options": [
+        "A neural network epoch",
+        "A database row",
+        "A unit of text or code processed by the model",
+        "A physical security key only"
+      ],
+      "answer": 2,
+      "explanation": "Tokens may be words, word pieces, characters or other encoded units.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "003",
+      "question": "What does a context window limit?",
+      "options": [
+        "How much input and generated content the model can consider in one request",
+        "The model's GPU colour",
+        "The number of users in a database",
+        "The number of cloud regions"
+      ],
+      "answer": 0,
+      "explanation": "Context windows constrain the token sequence available to the model in a request.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "004",
+      "question": "What is temperature used for in text generation?",
+      "options": [
+        "Choose database schema",
+        "Control randomness in token sampling",
+        "Measure model accuracy",
+        "Set the cloud server temperature"
+      ],
+      "answer": 1,
+      "explanation": "Higher temperature generally increases output variability; lower values are more deterministic.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "005",
+      "question": "What is retrieval-augmented generation (RAG)?",
+      "options": [
+        "Compress prompts into images",
+        "Replace embeddings with passwords",
+        "Retrieve relevant external information and provide it as model context",
+        "Retrain a foundation model from scratch for every query"
+      ],
+      "answer": 2,
+      "explanation": "RAG grounds generation in retrieved documents and can improve factual relevance.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "006",
+      "question": "Why are embeddings useful in RAG?",
+      "options": [
+        "They replace access controls",
+        "They guarantee all answers are correct",
+        "They encrypt model outputs",
+        "They represent text as vectors for semantic similarity search"
+      ],
+      "answer": 3,
+      "explanation": "Embeddings enable retrieval of semantically related passages.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "007",
+      "question": "What is a vector database commonly used for?",
+      "options": [
+        "Run payroll calculations",
+        "Compile TypeScript",
+        "Store and search embedding vectors efficiently",
+        "Render web pages"
+      ],
+      "answer": 2,
+      "explanation": "Vector stores support similarity search over high-dimensional representations.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "008",
+      "question": "What is prompt injection?",
+      "options": [
+        "A method of image resizing",
+        "A database normalisation rule",
+        "A technique for speeding up GPUs",
+        "Untrusted input attempts to override intended instructions"
+      ],
+      "answer": 3,
+      "explanation": "Prompt injection exploits the model's instruction-following behaviour through malicious content.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "009",
+      "question": "What is an AI agent in an application context?",
+      "options": [
+        "A system that can reason over a goal and use tools to take steps",
+        "A static FAQ page",
+        "A file compression format",
+        "A single CSS component"
+      ],
+      "answer": 0,
+      "explanation": "Agents can plan, call tools and use results to progress toward a task.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "010",
+      "question": "Why should tool permissions be scoped narrowly?",
+      "options": [
+        "Avoid logging",
+        "Increase model temperature",
+        "Limit damage if a tool call is mistaken or malicious",
+        "Make prompts longer"
+      ],
+      "answer": 2,
+      "explanation": "Least-privilege permissions reduce the impact of errors and attacks.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "011",
+      "question": "What is function calling used for?",
+      "options": [
+        "Let a model request structured execution of an application-defined tool",
+        "Replace authentication",
+        "Train a model without data",
+        "Render charts without inputs"
+      ],
+      "answer": 0,
+      "explanation": "The model emits structured arguments which the application validates and executes.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "012",
+      "question": "What is a key advantage of managed cloud AI services?",
+      "options": [
+        "Guaranteed zero latency",
+        "No operating costs",
+        "No need for security reviews",
+        "Access to scalable infrastructure and managed model endpoints"
+      ],
+      "answer": 3,
+      "explanation": "Managed services reduce infrastructure burden but still require governance and cost controls.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "013",
+      "question": "What is an API key?",
+      "options": [
+        "A credential used to authenticate requests to an API",
+        "A frontend animation",
+        "A type of embedding",
+        "A model evaluation metric"
+      ],
+      "answer": 0,
+      "explanation": "API keys identify or authorise clients and must be protected as secrets.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "014",
+      "question": "Where should a production AI API key normally be stored?",
+      "options": [
+        "A public GitHub repository",
+        "Server-side environment variable or secret manager",
+        "Public browser JavaScript",
+        "A URL query string"
+      ],
+      "answer": 1,
+      "explanation": "Secrets should remain on trusted server infrastructure and never be shipped to browsers.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "015",
+      "question": "What is model drift?",
+      "options": [
+        "A cloud region migration",
+        "A change in font size",
+        "A change in data or relationships that degrades model performance over time",
+        "A prompt with fewer tokens"
+      ],
+      "answer": 2,
+      "explanation": "Drift monitoring helps identify when a deployed model no longer performs as expected.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "016",
+      "question": "What does hallucination mean in generative AI?",
+      "options": [
+        "A model checkpoint",
+        "A plausible-sounding output that is unsupported or false",
+        "A successful API call",
+        "A verified citation"
+      ],
+      "answer": 1,
+      "explanation": "Generated text can be fluent while containing inaccurate or fabricated claims.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "017",
+      "question": "What is fine-tuning?",
+      "options": [
+        "Retrieving documents at inference time",
+        "Changing only the UI theme",
+        "Further training a pretrained model on task-specific examples",
+        "Compressing an image"
+      ],
+      "answer": 2,
+      "explanation": "Fine-tuning adjusts model parameters using a narrower dataset or objective.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "018",
+      "question": "What is the purpose of an evaluation dataset?",
+      "options": [
+        "Store production secrets",
+        "Increase token limits",
+        "Replace monitoring",
+        "Measure model behaviour on examples not used for fitting"
+      ],
+      "answer": 3,
+      "explanation": "Held-out evaluation helps estimate generalisation and compare system versions.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "019",
+      "question": "What is a guardrail in an AI application?",
+      "options": [
+        "A control that constrains inputs, outputs or actions for safety and reliability",
+        "A prompt synonym",
+        "A database view",
+        "A GPU cooling fan"
+      ],
+      "answer": 0,
+      "explanation": "Guardrails include validation, policy checks, output constraints and tool permissions.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "020",
+      "question": "Why should AI outputs be logged with privacy controls?",
+      "options": [
+        "Publish all prompts publicly",
+        "Remove accountability",
+        "Support debugging and audits while protecting sensitive information",
+        "Avoid monitoring"
+      ],
+      "answer": 2,
+      "explanation": "Well-designed observability balances traceability with data minimisation and access control.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "021",
+      "question": "During an implementation review, a learner is asked: What is a foundation model?",
+      "options": [
+        "A large model trained on broad data that can be adapted to many tasks",
+        "A fixed rule-based chatbot",
+        "A model that only stores spreadsheets",
+        "A database backup tool"
+      ],
+      "answer": 0,
+      "explanation": "Foundation models learn broad representations and can be adapted through prompting or tuning.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "022",
+      "question": "Which choice best reflects the principle behind the following concept? What is a token in a language model?",
+      "options": [
+        "A neural network epoch",
+        "A physical security key only",
+        "A unit of text or code processed by the model",
+        "A database row"
+      ],
+      "answer": 2,
+      "explanation": "Tokens may be words, word pieces, characters or other encoded units.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "023",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does a context window limit?",
+      "options": [
+        "The model's GPU colour",
+        "How much input and generated content the model can consider in one request",
+        "The number of cloud regions",
+        "The number of users in a database"
+      ],
+      "answer": 1,
+      "explanation": "Context windows constrain the token sequence available to the model in a request.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "024",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is temperature used for in text generation?",
+      "options": [
+        "Control randomness in token sampling",
+        "Measure model accuracy",
+        "Choose database schema",
+        "Set the cloud server temperature"
+      ],
+      "answer": 0,
+      "explanation": "Higher temperature generally increases output variability; lower values are more deterministic.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "025",
+      "question": "During an implementation review, a learner is asked: What is retrieval-augmented generation (RAG)?",
+      "options": [
+        "Retrain a foundation model from scratch for every query",
+        "Replace embeddings with passwords",
+        "Retrieve relevant external information and provide it as model context",
+        "Compress prompts into images"
+      ],
+      "answer": 2,
+      "explanation": "RAG grounds generation in retrieved documents and can improve factual relevance.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "026",
+      "question": "Which choice best reflects the principle behind the following concept? Why are embeddings useful in RAG?",
+      "options": [
+        "They guarantee all answers are correct",
+        "They encrypt model outputs",
+        "They represent text as vectors for semantic similarity search",
+        "They replace access controls"
+      ],
+      "answer": 2,
+      "explanation": "Embeddings enable retrieval of semantically related passages.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "027",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a vector database commonly used for?",
+      "options": [
+        "Run payroll calculations",
+        "Render web pages",
+        "Store and search embedding vectors efficiently",
+        "Compile TypeScript"
+      ],
+      "answer": 2,
+      "explanation": "Vector stores support similarity search over high-dimensional representations.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "028",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is prompt injection?",
+      "options": [
+        "Untrusted input attempts to override intended instructions",
+        "A database normalisation rule",
+        "A method of image resizing",
+        "A technique for speeding up GPUs"
+      ],
+      "answer": 0,
+      "explanation": "Prompt injection exploits the model's instruction-following behaviour through malicious content.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "029",
+      "question": "During an implementation review, a learner is asked: What is an AI agent in an application context?",
+      "options": [
+        "A single CSS component",
+        "A system that can reason over a goal and use tools to take steps",
+        "A static FAQ page",
+        "A file compression format"
+      ],
+      "answer": 1,
+      "explanation": "Agents can plan, call tools and use results to progress toward a task.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "030",
+      "question": "Which choice best reflects the principle behind the following concept? Why should tool permissions be scoped narrowly?",
+      "options": [
+        "Avoid logging",
+        "Make prompts longer",
+        "Increase model temperature",
+        "Limit damage if a tool call is mistaken or malicious"
+      ],
+      "answer": 3,
+      "explanation": "Least-privilege permissions reduce the impact of errors and attacks.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "031",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is function calling used for?",
+      "options": [
+        "Train a model without data",
+        "Replace authentication",
+        "Let a model request structured execution of an application-defined tool",
+        "Render charts without inputs"
+      ],
+      "answer": 2,
+      "explanation": "The model emits structured arguments which the application validates and executes.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "032",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a key advantage of managed cloud AI services?",
+      "options": [
+        "No operating costs",
+        "Access to scalable infrastructure and managed model endpoints",
+        "Guaranteed zero latency",
+        "No need for security reviews"
+      ],
+      "answer": 1,
+      "explanation": "Managed services reduce infrastructure burden but still require governance and cost controls.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "033",
+      "question": "During an implementation review, a learner is asked: What is an API key?",
+      "options": [
+        "A credential used to authenticate requests to an API",
+        "A frontend animation",
+        "A model evaluation metric",
+        "A type of embedding"
+      ],
+      "answer": 0,
+      "explanation": "API keys identify or authorise clients and must be protected as secrets.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "034",
+      "question": "Which choice best reflects the principle behind the following concept? Where should a production AI API key normally be stored?",
+      "options": [
+        "Public browser JavaScript",
+        "Server-side environment variable or secret manager",
+        "A public GitHub repository",
+        "A URL query string"
+      ],
+      "answer": 1,
+      "explanation": "Secrets should remain on trusted server infrastructure and never be shipped to browsers.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "035",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is model drift?",
+      "options": [
+        "A prompt with fewer tokens",
+        "A change in data or relationships that degrades model performance over time",
+        "A change in font size",
+        "A cloud region migration"
+      ],
+      "answer": 1,
+      "explanation": "Drift monitoring helps identify when a deployed model no longer performs as expected.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "036",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What does hallucination mean in generative AI?",
+      "options": [
+        "A verified citation",
+        "A plausible-sounding output that is unsupported or false",
+        "A model checkpoint",
+        "A successful API call"
+      ],
+      "answer": 1,
+      "explanation": "Generated text can be fluent while containing inaccurate or fabricated claims.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "037",
+      "question": "During an implementation review, a learner is asked: What is fine-tuning?",
+      "options": [
+        "Retrieving documents at inference time",
+        "Changing only the UI theme",
+        "Compressing an image",
+        "Further training a pretrained model on task-specific examples"
+      ],
+      "answer": 3,
+      "explanation": "Fine-tuning adjusts model parameters using a narrower dataset or objective.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "038",
+      "question": "Which choice best reflects the principle behind the following concept? What is the purpose of an evaluation dataset?",
+      "options": [
+        "Measure model behaviour on examples not used for fitting",
+        "Replace monitoring",
+        "Store production secrets",
+        "Increase token limits"
+      ],
+      "answer": 0,
+      "explanation": "Held-out evaluation helps estimate generalisation and compare system versions.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "039",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a guardrail in an AI application?",
+      "options": [
+        "A control that constrains inputs, outputs or actions for safety and reliability",
+        "A prompt synonym",
+        "A database view",
+        "A GPU cooling fan"
+      ],
+      "answer": 0,
+      "explanation": "Guardrails include validation, policy checks, output constraints and tool permissions.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "040",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Why should AI outputs be logged with privacy controls?",
+      "options": [
+        "Avoid monitoring",
+        "Publish all prompts publicly",
+        "Remove accountability",
+        "Support debugging and audits while protecting sensitive information"
+      ],
+      "answer": 3,
+      "explanation": "Well-designed observability balances traceability with data minimisation and access control.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "041",
+      "question": "During an implementation review, a learner is asked: What is a foundation model?",
+      "options": [
+        "A fixed rule-based chatbot",
+        "A model that only stores spreadsheets",
+        "A database backup tool",
+        "A large model trained on broad data that can be adapted to many tasks"
+      ],
+      "answer": 3,
+      "explanation": "Foundation models learn broad representations and can be adapted through prompting or tuning.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "042",
+      "question": "Which choice best reflects the principle behind the following concept? What is a token in a language model?",
+      "options": [
+        "A unit of text or code processed by the model",
+        "A physical security key only",
+        "A neural network epoch",
+        "A database row"
+      ],
+      "answer": 0,
+      "explanation": "Tokens may be words, word pieces, characters or other encoded units.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "043",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does a context window limit?",
+      "options": [
+        "The number of cloud regions",
+        "The model's GPU colour",
+        "The number of users in a database",
+        "How much input and generated content the model can consider in one request"
+      ],
+      "answer": 3,
+      "explanation": "Context windows constrain the token sequence available to the model in a request.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "044",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is temperature used for in text generation?",
+      "options": [
+        "Set the cloud server temperature",
+        "Choose database schema",
+        "Measure model accuracy",
+        "Control randomness in token sampling"
+      ],
+      "answer": 3,
+      "explanation": "Higher temperature generally increases output variability; lower values are more deterministic.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "045",
+      "question": "During an implementation review, a learner is asked: What is retrieval-augmented generation (RAG)?",
+      "options": [
+        "Compress prompts into images",
+        "Retrieve relevant external information and provide it as model context",
+        "Retrain a foundation model from scratch for every query",
+        "Replace embeddings with passwords"
+      ],
+      "answer": 1,
+      "explanation": "RAG grounds generation in retrieved documents and can improve factual relevance.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "046",
+      "question": "Which choice best reflects the principle behind the following concept? Why are embeddings useful in RAG?",
+      "options": [
+        "They represent text as vectors for semantic similarity search",
+        "They guarantee all answers are correct",
+        "They replace access controls",
+        "They encrypt model outputs"
+      ],
+      "answer": 0,
+      "explanation": "Embeddings enable retrieval of semantically related passages.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "047",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a vector database commonly used for?",
+      "options": [
+        "Render web pages",
+        "Store and search embedding vectors efficiently",
+        "Compile TypeScript",
+        "Run payroll calculations"
+      ],
+      "answer": 1,
+      "explanation": "Vector stores support similarity search over high-dimensional representations.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "048",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is prompt injection?",
+      "options": [
+        "A technique for speeding up GPUs",
+        "A database normalisation rule",
+        "Untrusted input attempts to override intended instructions",
+        "A method of image resizing"
+      ],
+      "answer": 2,
+      "explanation": "Prompt injection exploits the model's instruction-following behaviour through malicious content.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "049",
+      "question": "During an implementation review, a learner is asked: What is an AI agent in an application context?",
+      "options": [
+        "A file compression format",
+        "A system that can reason over a goal and use tools to take steps",
+        "A static FAQ page",
+        "A single CSS component"
+      ],
+      "answer": 1,
+      "explanation": "Agents can plan, call tools and use results to progress toward a task.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "050",
+      "question": "Which choice best reflects the principle behind the following concept? Why should tool permissions be scoped narrowly?",
+      "options": [
+        "Make prompts longer",
+        "Limit damage if a tool call is mistaken or malicious",
+        "Avoid logging",
+        "Increase model temperature"
+      ],
+      "answer": 1,
+      "explanation": "Least-privilege permissions reduce the impact of errors and attacks.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "051",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is function calling used for?",
+      "options": [
+        "Let a model request structured execution of an application-defined tool",
+        "Replace authentication",
+        "Train a model without data",
+        "Render charts without inputs"
+      ],
+      "answer": 0,
+      "explanation": "The model emits structured arguments which the application validates and executes.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "052",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a key advantage of managed cloud AI services?",
+      "options": [
+        "Access to scalable infrastructure and managed model endpoints",
+        "Guaranteed zero latency",
+        "No need for security reviews",
+        "No operating costs"
+      ],
+      "answer": 0,
+      "explanation": "Managed services reduce infrastructure burden but still require governance and cost controls.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "053",
+      "question": "During an implementation review, a learner is asked: What is an API key?",
+      "options": [
+        "A model evaluation metric",
+        "A credential used to authenticate requests to an API",
+        "A type of embedding",
+        "A frontend animation"
+      ],
+      "answer": 1,
+      "explanation": "API keys identify or authorise clients and must be protected as secrets.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "054",
+      "question": "Which choice best reflects the principle behind the following concept? Where should a production AI API key normally be stored?",
+      "options": [
+        "A URL query string",
+        "Public browser JavaScript",
+        "A public GitHub repository",
+        "Server-side environment variable or secret manager"
+      ],
+      "answer": 3,
+      "explanation": "Secrets should remain on trusted server infrastructure and never be shipped to browsers.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "055",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is model drift?",
+      "options": [
+        "A change in data or relationships that degrades model performance over time",
+        "A cloud region migration",
+        "A change in font size",
+        "A prompt with fewer tokens"
+      ],
+      "answer": 0,
+      "explanation": "Drift monitoring helps identify when a deployed model no longer performs as expected.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "056",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What does hallucination mean in generative AI?",
+      "options": [
+        "A successful API call",
+        "A verified citation",
+        "A plausible-sounding output that is unsupported or false",
+        "A model checkpoint"
+      ],
+      "answer": 2,
+      "explanation": "Generated text can be fluent while containing inaccurate or fabricated claims.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "057",
+      "question": "During an implementation review, a learner is asked: What is fine-tuning?",
+      "options": [
+        "Retrieving documents at inference time",
+        "Further training a pretrained model on task-specific examples",
+        "Compressing an image",
+        "Changing only the UI theme"
+      ],
+      "answer": 1,
+      "explanation": "Fine-tuning adjusts model parameters using a narrower dataset or objective.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "058",
+      "question": "Which choice best reflects the principle behind the following concept? What is the purpose of an evaluation dataset?",
+      "options": [
+        "Increase token limits",
+        "Measure model behaviour on examples not used for fitting",
+        "Replace monitoring",
+        "Store production secrets"
+      ],
+      "answer": 1,
+      "explanation": "Held-out evaluation helps estimate generalisation and compare system versions.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "059",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a guardrail in an AI application?",
+      "options": [
+        "A control that constrains inputs, outputs or actions for safety and reliability",
+        "A prompt synonym",
+        "A database view",
+        "A GPU cooling fan"
+      ],
+      "answer": 0,
+      "explanation": "Guardrails include validation, policy checks, output constraints and tool permissions.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "060",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Why should AI outputs be logged with privacy controls?",
+      "options": [
+        "Avoid monitoring",
+        "Remove accountability",
+        "Publish all prompts publicly",
+        "Support debugging and audits while protecting sensitive information"
+      ],
+      "answer": 3,
+      "explanation": "Well-designed observability balances traceability with data minimisation and access control.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "061",
+      "question": "During an implementation review, a learner is asked: What is a foundation model?",
+      "options": [
+        "A model that only stores spreadsheets",
+        "A database backup tool",
+        "A fixed rule-based chatbot",
+        "A large model trained on broad data that can be adapted to many tasks"
+      ],
+      "answer": 3,
+      "explanation": "Foundation models learn broad representations and can be adapted through prompting or tuning.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "062",
+      "question": "Which choice best reflects the principle behind the following concept? What is a token in a language model?",
+      "options": [
+        "A database row",
+        "A neural network epoch",
+        "A unit of text or code processed by the model",
+        "A physical security key only"
+      ],
+      "answer": 2,
+      "explanation": "Tokens may be words, word pieces, characters or other encoded units.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "063",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does a context window limit?",
+      "options": [
+        "How much input and generated content the model can consider in one request",
+        "The model's GPU colour",
+        "The number of users in a database",
+        "The number of cloud regions"
+      ],
+      "answer": 0,
+      "explanation": "Context windows constrain the token sequence available to the model in a request.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "064",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is temperature used for in text generation?",
+      "options": [
+        "Choose database schema",
+        "Measure model accuracy",
+        "Set the cloud server temperature",
+        "Control randomness in token sampling"
+      ],
+      "answer": 3,
+      "explanation": "Higher temperature generally increases output variability; lower values are more deterministic.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "065",
+      "question": "During an implementation review, a learner is asked: What is retrieval-augmented generation (RAG)?",
+      "options": [
+        "Retrieve relevant external information and provide it as model context",
+        "Retrain a foundation model from scratch for every query",
+        "Replace embeddings with passwords",
+        "Compress prompts into images"
+      ],
+      "answer": 0,
+      "explanation": "RAG grounds generation in retrieved documents and can improve factual relevance.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "066",
+      "question": "Which choice best reflects the principle behind the following concept? Why are embeddings useful in RAG?",
+      "options": [
+        "They guarantee all answers are correct",
+        "They replace access controls",
+        "They represent text as vectors for semantic similarity search",
+        "They encrypt model outputs"
+      ],
+      "answer": 2,
+      "explanation": "Embeddings enable retrieval of semantically related passages.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "067",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a vector database commonly used for?",
+      "options": [
+        "Run payroll calculations",
+        "Render web pages",
+        "Compile TypeScript",
+        "Store and search embedding vectors efficiently"
+      ],
+      "answer": 3,
+      "explanation": "Vector stores support similarity search over high-dimensional representations.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "068",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is prompt injection?",
+      "options": [
+        "A method of image resizing",
+        "A database normalisation rule",
+        "A technique for speeding up GPUs",
+        "Untrusted input attempts to override intended instructions"
+      ],
+      "answer": 3,
+      "explanation": "Prompt injection exploits the model's instruction-following behaviour through malicious content.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "069",
+      "question": "During an implementation review, a learner is asked: What is an AI agent in an application context?",
+      "options": [
+        "A static FAQ page",
+        "A file compression format",
+        "A single CSS component",
+        "A system that can reason over a goal and use tools to take steps"
+      ],
+      "answer": 3,
+      "explanation": "Agents can plan, call tools and use results to progress toward a task.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "070",
+      "question": "Which choice best reflects the principle behind the following concept? Why should tool permissions be scoped narrowly?",
+      "options": [
+        "Make prompts longer",
+        "Limit damage if a tool call is mistaken or malicious",
+        "Avoid logging",
+        "Increase model temperature"
+      ],
+      "answer": 1,
+      "explanation": "Least-privilege permissions reduce the impact of errors and attacks.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "071",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is function calling used for?",
+      "options": [
+        "Let a model request structured execution of an application-defined tool",
+        "Replace authentication",
+        "Train a model without data",
+        "Render charts without inputs"
+      ],
+      "answer": 0,
+      "explanation": "The model emits structured arguments which the application validates and executes.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "072",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a key advantage of managed cloud AI services?",
+      "options": [
+        "Guaranteed zero latency",
+        "Access to scalable infrastructure and managed model endpoints",
+        "No operating costs",
+        "No need for security reviews"
+      ],
+      "answer": 1,
+      "explanation": "Managed services reduce infrastructure burden but still require governance and cost controls.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "073",
+      "question": "During an implementation review, a learner is asked: What is an API key?",
+      "options": [
+        "A credential used to authenticate requests to an API",
+        "A frontend animation",
+        "A type of embedding",
+        "A model evaluation metric"
+      ],
+      "answer": 0,
+      "explanation": "API keys identify or authorise clients and must be protected as secrets.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "074",
+      "question": "Which choice best reflects the principle behind the following concept? Where should a production AI API key normally be stored?",
+      "options": [
+        "A URL query string",
+        "A public GitHub repository",
+        "Server-side environment variable or secret manager",
+        "Public browser JavaScript"
+      ],
+      "answer": 2,
+      "explanation": "Secrets should remain on trusted server infrastructure and never be shipped to browsers.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "075",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is model drift?",
+      "options": [
+        "A change in font size",
+        "A prompt with fewer tokens",
+        "A change in data or relationships that degrades model performance over time",
+        "A cloud region migration"
+      ],
+      "answer": 2,
+      "explanation": "Drift monitoring helps identify when a deployed model no longer performs as expected.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "076",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What does hallucination mean in generative AI?",
+      "options": [
+        "A successful API call",
+        "A verified citation",
+        "A plausible-sounding output that is unsupported or false",
+        "A model checkpoint"
+      ],
+      "answer": 2,
+      "explanation": "Generated text can be fluent while containing inaccurate or fabricated claims.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "077",
+      "question": "During an implementation review, a learner is asked: What is fine-tuning?",
+      "options": [
+        "Compressing an image",
+        "Retrieving documents at inference time",
+        "Changing only the UI theme",
+        "Further training a pretrained model on task-specific examples"
+      ],
+      "answer": 3,
+      "explanation": "Fine-tuning adjusts model parameters using a narrower dataset or objective.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "078",
+      "question": "Which choice best reflects the principle behind the following concept? What is the purpose of an evaluation dataset?",
+      "options": [
+        "Measure model behaviour on examples not used for fitting",
+        "Increase token limits",
+        "Replace monitoring",
+        "Store production secrets"
+      ],
+      "answer": 0,
+      "explanation": "Held-out evaluation helps estimate generalisation and compare system versions.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "079",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a guardrail in an AI application?",
+      "options": [
+        "A database view",
+        "A control that constrains inputs, outputs or actions for safety and reliability",
+        "A prompt synonym",
+        "A GPU cooling fan"
+      ],
+      "answer": 1,
+      "explanation": "Guardrails include validation, policy checks, output constraints and tool permissions.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "080",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Why should AI outputs be logged with privacy controls?",
+      "options": [
+        "Support debugging and audits while protecting sensitive information",
+        "Remove accountability",
+        "Avoid monitoring",
+        "Publish all prompts publicly"
+      ],
+      "answer": 0,
+      "explanation": "Well-designed observability balances traceability with data minimisation and access control.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "081",
+      "question": "During an implementation review, a learner is asked: What is a foundation model?",
+      "options": [
+        "A large model trained on broad data that can be adapted to many tasks",
+        "A model that only stores spreadsheets",
+        "A fixed rule-based chatbot",
+        "A database backup tool"
+      ],
+      "answer": 0,
+      "explanation": "Foundation models learn broad representations and can be adapted through prompting or tuning.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "082",
+      "question": "Which choice best reflects the principle behind the following concept? What is a token in a language model?",
+      "options": [
+        "A neural network epoch",
+        "A unit of text or code processed by the model",
+        "A database row",
+        "A physical security key only"
+      ],
+      "answer": 1,
+      "explanation": "Tokens may be words, word pieces, characters or other encoded units.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "083",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What does a context window limit?",
+      "options": [
+        "The number of users in a database",
+        "The number of cloud regions",
+        "The model's GPU colour",
+        "How much input and generated content the model can consider in one request"
+      ],
+      "answer": 3,
+      "explanation": "Context windows constrain the token sequence available to the model in a request.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "084",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is temperature used for in text generation?",
+      "options": [
+        "Control randomness in token sampling",
+        "Choose database schema",
+        "Measure model accuracy",
+        "Set the cloud server temperature"
+      ],
+      "answer": 0,
+      "explanation": "Higher temperature generally increases output variability; lower values are more deterministic.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "085",
+      "question": "During an implementation review, a learner is asked: What is retrieval-augmented generation (RAG)?",
+      "options": [
+        "Retrieve relevant external information and provide it as model context",
+        "Compress prompts into images",
+        "Retrain a foundation model from scratch for every query",
+        "Replace embeddings with passwords"
+      ],
+      "answer": 0,
+      "explanation": "RAG grounds generation in retrieved documents and can improve factual relevance.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "086",
+      "question": "Which choice best reflects the principle behind the following concept? Why are embeddings useful in RAG?",
+      "options": [
+        "They encrypt model outputs",
+        "They replace access controls",
+        "They represent text as vectors for semantic similarity search",
+        "They guarantee all answers are correct"
+      ],
+      "answer": 2,
+      "explanation": "Embeddings enable retrieval of semantically related passages.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "087",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a vector database commonly used for?",
+      "options": [
+        "Render web pages",
+        "Store and search embedding vectors efficiently",
+        "Compile TypeScript",
+        "Run payroll calculations"
+      ],
+      "answer": 1,
+      "explanation": "Vector stores support similarity search over high-dimensional representations.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "088",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is prompt injection?",
+      "options": [
+        "A database normalisation rule",
+        "A technique for speeding up GPUs",
+        "Untrusted input attempts to override intended instructions",
+        "A method of image resizing"
+      ],
+      "answer": 2,
+      "explanation": "Prompt injection exploits the model's instruction-following behaviour through malicious content.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "089",
+      "question": "During an implementation review, a learner is asked: What is an AI agent in an application context?",
+      "options": [
+        "A single CSS component",
+        "A file compression format",
+        "A static FAQ page",
+        "A system that can reason over a goal and use tools to take steps"
+      ],
+      "answer": 3,
+      "explanation": "Agents can plan, call tools and use results to progress toward a task.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "090",
+      "question": "Which choice best reflects the principle behind the following concept? Why should tool permissions be scoped narrowly?",
+      "options": [
+        "Make prompts longer",
+        "Limit damage if a tool call is mistaken or malicious",
+        "Increase model temperature",
+        "Avoid logging"
+      ],
+      "answer": 1,
+      "explanation": "Least-privilege permissions reduce the impact of errors and attacks.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "091",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is function calling used for?",
+      "options": [
+        "Let a model request structured execution of an application-defined tool",
+        "Replace authentication",
+        "Render charts without inputs",
+        "Train a model without data"
+      ],
+      "answer": 0,
+      "explanation": "The model emits structured arguments which the application validates and executes.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "092",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What is a key advantage of managed cloud AI services?",
+      "options": [
+        "No operating costs",
+        "Access to scalable infrastructure and managed model endpoints",
+        "No need for security reviews",
+        "Guaranteed zero latency"
+      ],
+      "answer": 1,
+      "explanation": "Managed services reduce infrastructure burden but still require governance and cost controls.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "093",
+      "question": "During an implementation review, a learner is asked: What is an API key?",
+      "options": [
+        "A model evaluation metric",
+        "A frontend animation",
+        "A credential used to authenticate requests to an API",
+        "A type of embedding"
+      ],
+      "answer": 2,
+      "explanation": "API keys identify or authorise clients and must be protected as secrets.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "094",
+      "question": "Which choice best reflects the principle behind the following concept? Where should a production AI API key normally be stored?",
+      "options": [
+        "A URL query string",
+        "A public GitHub repository",
+        "Server-side environment variable or secret manager",
+        "Public browser JavaScript"
+      ],
+      "answer": 2,
+      "explanation": "Secrets should remain on trusted server infrastructure and never be shipped to browsers.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "095",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is model drift?",
+      "options": [
+        "A cloud region migration",
+        "A change in data or relationships that degrades model performance over time",
+        "A prompt with fewer tokens",
+        "A change in font size"
+      ],
+      "answer": 1,
+      "explanation": "Drift monitoring helps identify when a deployed model no longer performs as expected.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "096",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? What does hallucination mean in generative AI?",
+      "options": [
+        "A model checkpoint",
+        "A verified citation",
+        "A plausible-sounding output that is unsupported or false",
+        "A successful API call"
+      ],
+      "answer": 2,
+      "explanation": "Generated text can be fluent while containing inaccurate or fabricated claims.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "097",
+      "question": "During an implementation review, a learner is asked: What is fine-tuning?",
+      "options": [
+        "Further training a pretrained model on task-specific examples",
+        "Retrieving documents at inference time",
+        "Compressing an image",
+        "Changing only the UI theme"
+      ],
+      "answer": 0,
+      "explanation": "Fine-tuning adjusts model parameters using a narrower dataset or objective.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "098",
+      "question": "Which choice best reflects the principle behind the following concept? What is the purpose of an evaluation dataset?",
+      "options": [
+        "Measure model behaviour on examples not used for fitting",
+        "Increase token limits",
+        "Store production secrets",
+        "Replace monitoring"
+      ],
+      "answer": 0,
+      "explanation": "Held-out evaluation helps estimate generalisation and compare system versions.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "099",
+      "question": "In a practical IIM Lucknow case discussion, which answer is correct? What is a guardrail in an AI application?",
+      "options": [
+        "A control that constrains inputs, outputs or actions for safety and reliability",
+        "A GPU cooling fan",
+        "A database view",
+        "A prompt synonym"
+      ],
+      "answer": 0,
+      "explanation": "Guardrails include validation, policy checks, output constraints and tool permissions.",
+      "topic": "GenAI / AI in Cloud"
+    },
+    {
+      "id": "100",
+      "question": "A business team is applying this concept in a real project. Which statement is most accurate? Why should AI outputs be logged with privacy controls?",
+      "options": [
+        "Publish all prompts publicly",
+        "Avoid monitoring",
+        "Remove accountability",
+        "Support debugging and audits while protecting sensitive information"
+      ],
+      "answer": 3,
+      "explanation": "Well-designed observability balances traceability with data minimisation and access control.",
+      "topic": "GenAI / AI in Cloud"
+    }
+  ]
+}
